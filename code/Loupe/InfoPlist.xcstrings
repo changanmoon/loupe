@@ -109,7 +109,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Loupe"
           }
         }
@@ -223,7 +223,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Loupe"
           }
         }
@@ -337,8 +337,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe counts songs, albums, and playlists, and shows your top genres and artists. It never plays back audio."
+            "state" : "translated",
+            "value" : "Loupe 計算歌曲、專輯與播放列表，以及顯示你的熱門類型與藝術家。它永不播放音訊。"
           }
         }
       }
@@ -451,8 +451,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe runs a five-second Bluetooth LE scan for nearby peripherals. No identifiers are stored or sent anywhere."
+            "state" : "translated",
+            "value" : "Loupe 對附近的周邊裝置執行 5 秒鐘的藍牙 LE 掃描。不會儲存或傳送識別碼至任何位置。"
           }
         }
       }
@@ -565,8 +565,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe counts calendars, sources and events in a 60-day window. It does not read event titles or notes."
+            "state" : "translated",
+            "value" : "Loupe 於 60 日的時間範圍內計算日曆、來源與事件。它不會讀取事件標題或備註。"
           }
         }
       }
@@ -679,8 +679,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe enumerates camera hardware: lens type, zoom range, field of view. It never opens the camera sensor."
+            "state" : "translated",
+            "value" : "Loupe 列舉相機硬件，當中包括：鏡頭種類、變焦範圍與視野。它永不啟󠄁用相機感應器。"
           }
         }
       }
@@ -793,8 +793,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe counts contacts and contact field labels. It does not display names, phone numbers, email addresses, or postal addresses."
+            "state" : "translated",
+            "value" : "Loupe 計算通訊錄與聯絡人欄位標籤。它不會顯示姓名、電話號碼、電郵地址或郵寄地址。"
           }
         }
       }
@@ -907,8 +907,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe runs short Bonjour discovery of services on your local network. Service names are not stored."
+            "state" : "translated",
+            "value" : "Loupe 在你的區域網絡上執行簡短 Bonjour 發現服務。不會儲存服務名稱。"
           }
         }
       }
@@ -1021,8 +1021,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe reads one location fix to demonstrate coordinate-based fingerprinting. Nothing is recorded or transmitted."
+            "state" : "translated",
+            "value" : "Loupe 會讀取一次位置定位資料，以展示基於座標的指紋。 不會記錄或傳送資料。"
           }
         }
       }
@@ -1135,8 +1135,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe reads microphone route information and data sources. It never records audio."
+            "state" : "translated",
+            "value" : "Loupe 讀取咪高風路徑資訊與資料來源。它永不錄製音訊。"
           }
         }
       }
@@ -1249,8 +1249,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe samples motion sensors and reads today's pedometer totals to show behavioral signals. Nothing is sent anywhere."
+            "state" : "translated",
+            "value" : "Loupe 對動作感應器進行取樣，並讀取今日的計步器總數，以顯示行為訊號。不會傳送資料至任何位置。"
           }
         }
       }
@@ -1363,8 +1363,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe counts photo library assets and collections, and optionally looks up geotag locations. It never reads image data."
+            "state" : "translated",
+            "value" : "Loupe 計算相片圖庫內容與選集，以及可以選擇查詢地理標記位置。它永不讀取影像資料。"
           }
         }
       }
@@ -1477,8 +1477,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe counts reminder lists, shows list titles, and counts incomplete reminders. It does not display reminder titles or notes."
+            "state" : "translated",
+            "value" : "Loupe 計算提醒事項列表，顯示列表標題，以及計算不完成的提醒事項。它不會顯示提醒事項標題或備註。"
           }
         }
       }
