@@ -102,8 +102,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "(none)"
+            "state" : "translated",
+            "value" : "（無）"
           }
         }
       }
@@ -209,8 +209,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "(not looked up)"
+            "state" : "translated",
+            "value" : "(未查詢到)"
           }
         }
       }
@@ -428,13 +428,14 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%1$@, %2$@"
+            "state" : "translated",
+            "value" : "%1$@，%2$@"
           }
         }
       }
     },
     "%lld" : {
+      "extractionState" : "translated",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -534,7 +535,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "%lld"
           }
         }
@@ -872,8 +873,8 @@
             "plural" : {
               "other" : {
                 "stringUnit" : {
-                  "state" : "needs_review",
-                  "value" : "%lld loaded signals"
+                  "state" : "translated",
+                  "value" : "%lld 個已載入的訊號"
                 }
               }
             }
@@ -1219,8 +1220,8 @@
             "plural" : {
               "other" : {
                 "stringUnit" : {
-                  "state" : "needs_review",
-                  "value" : "%lld seconds"
+                  "state" : "translated",
+                  "value" : "%lld 秒"
                 }
               }
             }
@@ -1560,8 +1561,8 @@
             "plural" : {
               "other" : {
                 "stringUnit" : {
-                  "state" : "needs_review",
-                  "value" : "%lld signals collected"
+                  "state" : "translated",
+                  "value" : "%lld 個已收集的訊號"
                 }
               }
             }
@@ -1991,8 +1992,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "12-hour clock"
+            "state" : "translated",
+            "value" : "12小時制"
           }
         }
       }
@@ -2098,8 +2099,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "24-hour clock"
+            "state" : "translated",
+            "value" : "24小時制"
           }
         }
       }
@@ -2525,8 +2526,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "About"
+            "state" : "translated",
+            "value" : "關於"
           }
         }
       }
@@ -2631,8 +2632,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "About Mysk"
+            "state" : "translated",
+            "value" : "關於 Mysk"
           }
         }
       }
@@ -3487,8 +3488,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Accessibility"
+            "state" : "translated",
+            "value" : "輔助使用"
           }
         }
       }
@@ -3594,7 +3595,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "accessibilityContrast"
           }
         }
@@ -3915,8 +3916,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Activity"
+            "state" : "translated",
+            "value" : "活動"
           }
         }
       }
@@ -4771,8 +4772,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Advanced"
+            "state" : "translated",
+            "value" : "進階"
           }
         }
       }
@@ -5199,8 +5200,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Albums"
+            "state" : "translated",
+            "value" : "專輯"
           }
         }
       }
@@ -5520,8 +5521,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "All voices"
+            "state" : "translated",
+            "value" : "所有聲音"
           }
         }
       }
@@ -5627,8 +5628,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Allowed"
+            "state" : "translated",
+            "value" : "已允許"
           }
         }
       }
@@ -6167,8 +6168,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "App & Bundle"
+            "state" : "translated",
+            "value" : "App 與套裝"
           }
         }
       }
@@ -6488,8 +6489,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "App Store country"
+            "state" : "translated",
+            "value" : "App Store 地區"
           }
         }
       }
@@ -6702,8 +6703,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Apple Account"
+            "state" : "translated",
+            "value" : "Apple帳户"
           }
         }
       }
@@ -7344,8 +7345,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Artists"
+            "state" : "translated",
+            "value" : "藝人"
           }
         }
       }
@@ -7558,7 +7559,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "AssistiveTouch"
           }
         }
@@ -7772,8 +7773,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Audio"
+            "state" : "translated",
+            "value" : "音訊"
           }
         }
       }
@@ -7879,8 +7880,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Audio count"
+            "state" : "translated",
+            "value" : "音訊數量"
           }
         }
       }
@@ -8093,8 +8094,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Authorization"
+            "state" : "translated",
+            "value" : "授權"
           }
         }
       }
@@ -8627,8 +8628,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Back"
+            "state" : "translated",
+            "value" : "返回"
           }
         }
       }
@@ -9482,8 +9483,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Blog"
+            "state" : "translated",
+            "value" : "部落格"
           }
         }
       }
@@ -9589,8 +9590,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bluetooth"
+            "state" : "translated",
+            "value" : "藍牙"
           }
         }
       }
@@ -9696,8 +9697,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bluetooth unavailable"
+            "state" : "translated",
+            "value" : "藍牙無法使用"
           }
         }
       }
@@ -9803,8 +9804,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "bold text"
+            "state" : "translated",
+            "value" : "粗體"
           }
         }
       }
@@ -9910,7 +9911,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "BoldText"
           }
         }
@@ -10445,8 +10446,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Brightness"
+            "state" : "translated",
+            "value" : "亮度"
           }
         }
       }
@@ -10766,8 +10767,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Buddhist"
+            "state" : "translated",
+            "value" : "佛曆"
           }
         }
       }
@@ -10980,7 +10981,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "ButtonShapes"
           }
         }
@@ -11087,8 +11088,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Calendar"
+            "state" : "translated",
+            "value" : "日曆"
           }
         }
       }
@@ -11194,8 +11195,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Calendar count"
+            "state" : "translated",
+            "value" : "日曆數量"
           }
         }
       }
@@ -11729,8 +11730,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Camera"
+            "state" : "translated",
+            "value" : "相機"
           }
         }
       }
@@ -11836,8 +11837,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Camera %lld"
+            "state" : "translated",
+            "value" : "相機 %lld"
           }
         }
       }
@@ -11943,8 +11944,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Camera %lld uniqueID"
+            "state" : "translated",
+            "value" : "相機 %lld uniqueID"
           }
         }
       }
@@ -12050,8 +12051,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Camera count"
+            "state" : "translated",
+            "value" : "相機數量"
           }
         }
       }
@@ -12264,8 +12265,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Cameras"
+            "state" : "translated",
+            "value" : "相機"
           }
         }
       }
@@ -12692,8 +12693,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Celsius"
+            "state" : "translated",
+            "value" : "攝氏"
           }
         }
       }
@@ -12906,7 +12907,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "changeCount"
           }
         }
@@ -13227,8 +13228,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Chinese"
+            "state" : "translated",
+            "value" : "農曆"
           }
         }
       }
@@ -13548,7 +13549,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "ClosedCaptioning"
           }
         }
@@ -14404,8 +14405,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Connected input hardware (built-in, headset, or accessory microphone)."
+            "state" : "translated",
+            "value" : "已連接的輸入硬件（內建、耳機或配件咪高風）。"
           }
         }
       }
@@ -14511,8 +14512,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Contact count"
+            "state" : "translated",
+            "value" : "聯絡人數量"
           }
         }
       }
@@ -14618,8 +14619,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Contacts"
+            "state" : "translated",
+            "value" : "通訊錄"
           }
         }
       }
@@ -14725,8 +14726,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Container count"
+            "state" : "translated",
+            "value" : "容器數量"
           }
         }
       }
@@ -15045,8 +15046,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Copied"
+            "state" : "translated",
+            "value" : "已複製"
           }
         }
       }
@@ -15152,8 +15153,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Coptic"
+            "state" : "translated",
+            "value" : "科普特曆"
           }
         }
       }
@@ -15364,8 +15365,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Copy value"
+            "state" : "translated",
+            "value" : "複製值"
           }
         }
       }
@@ -17397,8 +17398,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Default"
+            "state" : "translated",
+            "value" : "預設"
           }
         }
       }
@@ -17611,8 +17612,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Denied"
+            "state" : "translated",
+            "value" : "已拒絕"
           }
         }
       }
@@ -17718,8 +17719,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Denied, %@"
+            "state" : "translated",
+            "value" : "已拒絕，%@"
           }
         }
       }
@@ -18039,14 +18040,14 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Device Identity"
+            "state" : "translated",
+            "value" : "裝置身分"
           }
         }
       }
     },
     "Device Motion" : {
-      "comment" : "Category title shown in the home list, navigation bar, and as a heading on the per-category screen.",
+      "comment" : "Category title shown in the home list, navigation bar, and as a heading on the per-category screen.\nSignal card name in the Device Motion category — placeholder shown on macOS where CoreMotion is unavailable.",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -18253,8 +18254,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Device name"
+            "state" : "translated",
+            "value" : "裝置名稱"
           }
         }
       }
@@ -18360,7 +18361,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "DifferentiateWithoutColor"
           }
         }
@@ -18574,8 +18575,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Display"
+            "state" : "translated",
+            "value" : "顯示"
           }
         }
       }
@@ -18788,7 +18789,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "displayGamut"
           }
         }
@@ -19215,8 +19216,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Done"
+            "state" : "translated",
+            "value" : "完成"
           }
         }
       }
@@ -19321,8 +19322,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Download Psylo"
+            "state" : "translated",
+            "value" : "下載 Psylo"
           }
         }
       }
@@ -19754,8 +19755,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Email count"
+            "state" : "translated",
+            "value" : "電郵地址數目"
           }
         }
       }
@@ -19860,8 +19861,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enable %@"
+            "state" : "translated",
+            "value" : "啟󠄁用 %@"
           }
         }
       }
@@ -19967,8 +19968,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enabled"
+            "state" : "translated",
+            "value" : "已啟󠄁用"
           }
         }
       }
@@ -20181,8 +20182,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enhanced"
+            "state" : "translated",
+            "value" : "已強化"
           }
         }
       }
@@ -20288,8 +20289,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enhanced / Premium voices"
+            "state" : "translated",
+            "value" : "已强化/優質聲音"
           }
         }
       }
@@ -20394,8 +20395,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enjoying Loupe? Check out Psylo"
+            "state" : "translated",
+            "value" : "喜歡 Loupe 嗎？看看 Psylo"
           }
         }
       }
@@ -21357,8 +21358,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ethiopic"
+            "state" : "translated",
+            "value" : "埃塞俄比亞曆"
           }
         }
       }
@@ -21464,8 +21465,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ethiopic (Amete Alem)"
+            "state" : "translated",
+            "value" : "埃塞俄比亞曆（Amete Alem）"
           }
         }
       }
@@ -21678,8 +21679,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Events (±30 days)"
+            "state" : "translated",
+            "value" : "行程 (±30 日)"
           }
         }
       }
@@ -21891,8 +21892,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Export report"
+            "state" : "translated",
+            "value" : "輸出報告"
           }
         }
       }
@@ -21998,8 +21999,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Fahrenheit"
+            "state" : "translated",
+            "value" : "華氏"
           }
         }
       }
@@ -22105,8 +22106,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Female"
+            "state" : "translated",
+            "value" : "女性"
           }
         }
       }
@@ -22317,8 +22318,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Fingerprinting recognizes a %@ by combining ordinary settings instead of relying on a tracker ID. Region, languages, model, storage size, even uptime each narrow the pool of possible devices. Enough of them together can single yours out with reasonable confidence."
+            "state" : "translated",
+            "value" : "「指紋」透過結合一般設定來識別 %@，而非依賴追蹤器 ID。無論地區、語言、型號、儲存空間大小，甚至開啟時間，都能縮小可能裝置的範圍。當這些因素足夠多且結合在一起時，就可以有合理的置信度認出你的裝置。"
           }
         }
       }
@@ -22424,8 +22425,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "First day of week"
+            "state" : "translated",
+            "value" : "一星期的第一日"
           }
         }
       }
@@ -22531,8 +22532,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "First install date"
+            "state" : "translated",
+            "value" : "首次安裝日期"
           }
         }
       }
@@ -23066,8 +23067,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Fonts"
+            "state" : "translated",
+            "value" : "字體"
           }
         }
       }
@@ -23387,8 +23388,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Friday"
+            "state" : "translated",
+            "value" : "週五"
           }
         }
       }
@@ -24029,7 +24030,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Google Cast"
           }
         }
@@ -24243,8 +24244,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "GPU name"
+            "state" : "translated",
+            "value" : "GPU 名稱"
           }
         }
       }
@@ -24992,8 +24993,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gregorian"
+            "state" : "translated",
+            "value" : "西曆"
           }
         }
       }
@@ -25634,7 +25635,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "hasColors"
           }
         }
@@ -25848,7 +25849,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "hasImages"
           }
         }
@@ -25955,7 +25956,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "hasStrings"
           }
         }
@@ -26062,7 +26063,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "hasURLs"
           }
         }
@@ -26169,8 +26170,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hebrew"
+            "state" : "translated",
+            "value" : "希伯來曆"
           }
         }
       }
@@ -26704,8 +26705,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hour cycle"
+            "state" : "translated",
+            "value" : "小時制"
           }
         }
       }
@@ -26918,13 +26919,14 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "hw.cputype"
           }
         }
       }
     },
     "hw.machine" : {
+      "extractionState" : "translated",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -27024,7 +27026,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "hw.machine"
           }
         }
@@ -27452,7 +27454,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "identifierForVendor"
           }
         }
@@ -27559,8 +27561,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Image count"
+            "state" : "translated",
+            "value" : "影像數量"
           }
         }
       }
@@ -27666,8 +27668,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "imperial"
+            "state" : "translated",
+            "value" : "英制"
           }
         }
       }
@@ -27773,8 +27775,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "imperial (UK)"
+            "state" : "translated",
+            "value" : "英制（英國）"
           }
         }
       }
@@ -27880,8 +27882,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Important"
+            "state" : "translated",
+            "value" : "重要"
           }
         }
       }
@@ -28094,7 +28096,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "IncreaseContrast"
           }
         }
@@ -28415,8 +28417,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Indian National"
+            "state" : "translated",
+            "value" : "印度曆"
           }
         }
       }
@@ -28849,8 +28851,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Input"
+            "state" : "translated",
+            "value" : "輸入"
           }
         }
       }
@@ -28956,8 +28958,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Input channels"
+            "state" : "translated",
+            "value" : "輸入聲道"
           }
         }
       }
@@ -29277,8 +29279,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Install date"
+            "state" : "translated",
+            "value" : "安裝日期"
           }
         }
       }
@@ -29919,8 +29921,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Installed voices"
+            "state" : "translated",
+            "value" : "已安裝的聲音"
           }
         }
       }
@@ -30026,8 +30028,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Installed Voices"
+            "state" : "translated",
+            "value" : "已安裝的聲音"
           }
         }
       }
@@ -30668,7 +30670,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "isExpensive"
           }
         }
@@ -30775,8 +30777,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Islamic"
+            "state" : "translated",
+            "value" : "伊斯蘭曆"
           }
         }
       }
@@ -30989,8 +30991,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Japanese"
+            "state" : "translated",
+            "value" : "日本曆"
           }
         }
       }
@@ -31096,7 +31098,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "kern.hostname"
           }
         }
@@ -31203,7 +31205,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "kern.version"
           }
         }
@@ -31417,8 +31419,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Keyboard languages"
+            "state" : "translated",
+            "value" : "鍵盤語言"
           }
         }
       }
@@ -31952,8 +31954,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "left"
+            "state" : "translated",
+            "value" : "左"
           }
         }
       }
@@ -32165,8 +32167,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Let's Go"
+            "state" : "translated",
+            "value" : "開始吧"
           }
         }
       }
@@ -32593,8 +32595,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Light or dark mode preference."
+            "state" : "translated",
+            "value" : "偏好淺色或深色模式。"
           }
         }
       }
@@ -33339,8 +33341,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loading"
+            "state" : "translated",
+            "value" : "正在載入"
           }
         }
       }
@@ -33553,8 +33555,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Local Network"
+            "state" : "translated",
+            "value" : "區域網絡"
           }
         }
       }
@@ -33981,7 +33983,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Locale.identifier"
           }
         }
@@ -34088,8 +34090,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Location"
+            "state" : "translated",
+            "value" : "位置"
           }
         }
       }
@@ -34409,8 +34411,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Lockdown Mode"
+            "state" : "translated",
+            "value" : "封鎖模式"
           }
         }
       }
@@ -34516,8 +34518,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Lockdown Mode is turned on for this %@."
+            "state" : "translated",
+            "value" : "已為此 %@ 開啟封鎖模式。"
           }
         }
       }
@@ -34623,8 +34625,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Lockdown Mode is uncommon and has to be turned on manually."
+            "state" : "translated",
+            "value" : "封鎖模式並非常見，且必須手動開啟󠄁。"
           }
         }
       }
@@ -35157,7 +35159,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Loupe"
           }
         }
@@ -35370,8 +35372,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe is a free, open source research app from Mysk. If this work helps you understand what apps can learn about your device, try Psylo: our privacy-first browser for iOS and iPadOS with proxy-backed browsing, isolated tabs, and anti-fingerprinting protections."
+            "state" : "translated",
+            "value" : "Loupe 是 Mysk 的免費開放源始碼研究應用程式。如這項工作能助你明白應用程式怎樣了解你的裝置，不妨試下 Psylo——我們為 iOS 與 iPadOS 而設的隱私優先瀏覽器，具有代理伺服器支援的瀏覽、隔離分頁與防「指紋」保護功能。"
           }
         }
       }
@@ -35701,8 +35703,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe report"
+            "state" : "translated",
+            "value" : "Loupe 報告"
           }
         }
       }
@@ -36022,8 +36024,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Low power mode"
+            "state" : "translated",
+            "value" : "低耗電模式"
           }
         }
       }
@@ -36128,8 +36130,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Made by Mysk"
+            "state" : "translated",
+            "value" : "由 Mysk 製作"
           }
         }
       }
@@ -36449,8 +36451,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Male"
+            "state" : "translated",
+            "value" : "男性"
           }
         }
       }
@@ -36555,7 +36557,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Mastodon"
           }
         }
@@ -37090,7 +37092,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Metal"
           }
         }
@@ -37304,8 +37306,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "metric"
+            "state" : "translated",
+            "value" : "公制"
           }
         }
       }
@@ -37625,8 +37627,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Monday"
+            "state" : "translated",
+            "value" : "週一"
           }
         }
       }
@@ -37732,7 +37734,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "MonoAudio"
           }
         }
@@ -38060,7 +38062,7 @@
       }
     },
     "Motion & Sensors" : {
-      "comment" : "Category title shown in the home list, navigation bar, and as a heading on the per-category screen.",
+      "comment" : "Category title shown in the home list, navigation bar, and as a heading on the per-category screen.\nSignal card name in the Motion & Sensors category — placeholder shown on macOS where CoreMotion is unavailable.",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -38588,8 +38590,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Music"
+            "state" : "translated",
+            "value" : "音樂"
           }
         }
       }
@@ -38695,8 +38697,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Music Library"
+            "state" : "translated",
+            "value" : "音樂資料庫"
           }
         }
       }
@@ -39123,7 +39125,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "nativeScale"
           }
         }
@@ -39444,7 +39446,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "navigator.languages"
           }
         }
@@ -39551,7 +39553,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "navigator.platform"
           }
         }
@@ -39658,7 +39660,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "navigator.userAgent"
           }
         }
@@ -39765,8 +39767,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Needs permission"
+            "state" : "translated",
+            "value" : "需要權限"
           }
         }
       }
@@ -39872,8 +39874,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Needs Permission"
+            "state" : "translated",
+            "value" : "需要權限"
           }
         }
       }
@@ -39979,8 +39981,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Network"
+            "state" : "translated",
+            "value" : "網絡"
           }
         }
       }
@@ -40299,8 +40301,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Next"
+            "state" : "translated",
+            "value" : "下一個"
           }
         }
       }
@@ -40620,8 +40622,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "No default device"
+            "state" : "translated",
+            "value" : "無預設裝置"
           }
         }
       }
@@ -40727,8 +40729,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "none"
+            "state" : "translated",
+            "value" : "無"
           }
         }
       }
@@ -41261,8 +41263,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Not determined"
+            "state" : "translated",
+            "value" : "未確定"
           }
         }
       }
@@ -41368,8 +41370,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Not enabled"
+            "state" : "translated",
+            "value" : "未啟󠄁用"
           }
         }
       }
@@ -43080,7 +43082,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "numberOfItems"
           }
         }
@@ -43294,7 +43296,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "OnOffLabels"
           }
         }
@@ -43400,8 +43402,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Open Settings"
+            "state" : "translated",
+            "value" : "開啟󠄁「設定」"
           }
         }
       }
@@ -43721,8 +43723,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "OS version string"
+            "state" : "translated",
+            "value" : "OS 版本字串"
           }
         }
       }
@@ -44042,8 +44044,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Output"
+            "state" : "translated",
+            "value" : "輸出"
           }
         }
       }
@@ -44149,8 +44151,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Output channels"
+            "state" : "translated",
+            "value" : "輸出聲道"
           }
         }
       }
@@ -44363,8 +44365,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Output volume"
+            "state" : "translated",
+            "value" : "輸出音量"
           }
         }
       }
@@ -44684,8 +44686,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Persian"
+            "state" : "translated",
+            "value" : "波斯曆"
           }
         }
       }
@@ -45219,8 +45221,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Photos"
+            "state" : "translated",
+            "value" : "相片"
           }
         }
       }
@@ -45754,8 +45756,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Playlists"
+            "state" : "translated",
+            "value" : "播放清單"
           }
         }
       }
@@ -46509,8 +46511,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "prefer %1$@ instead of %2$@"
+            "state" : "translated",
+            "value" : "偏好 %1$@，而非 %2$@"
           }
         }
       }
@@ -46735,8 +46737,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "prefer %1$@ units instead of %2$@"
+            "state" : "translated",
+            "value" : "偏好%1$@单位，而非%2$@"
           }
         }
       }
@@ -46949,8 +46951,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Preferred languages"
+            "state" : "translated",
+            "value" : "偏好的語言"
           }
         }
       }
@@ -47270,8 +47272,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Premium"
+            "state" : "translated",
+            "value" : "優質"
           }
         }
       }
@@ -47490,8 +47492,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "price things in %1$@ instead of %2$@"
+            "state" : "translated",
+            "value" : "使用%1$@表示價格，而非%2$@"
           }
         }
       }
@@ -47597,8 +47599,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Printers"
+            "state" : "translated",
+            "value" : "打印機"
           }
         }
       }
@@ -47704,8 +47706,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Processor count"
+            "state" : "translated",
+            "value" : "處理器數量"
           }
         }
       }
@@ -47810,8 +47812,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Put it together"
+            "state" : "translated",
+            "value" : "結合在一起"
           }
         }
       }
@@ -48130,8 +48132,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Rate Loupe"
+            "state" : "translated",
+            "value" : "評分 Loupe"
           }
         }
       }
@@ -49307,8 +49309,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Reduce Motion"
+            "state" : "translated",
+            "value" : "減少動態效果"
           }
         }
       }
@@ -49521,7 +49523,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "ReduceTransparency"
           }
         }
@@ -49627,8 +49629,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Refresh"
+            "state" : "translated",
+            "value" : "重新整理"
           }
         }
       }
@@ -50055,8 +50057,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Reminder lists"
+            "state" : "translated",
+            "value" : "提醒事項列表"
           }
         }
       }
@@ -50269,8 +50271,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Reminders"
+            "state" : "translated",
+            "value" : "提醒事項"
           }
         }
       }
@@ -50376,8 +50378,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Republic of China"
+            "state" : "translated",
+            "value" : "中華民國曆"
           }
         }
       }
@@ -50483,8 +50485,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Requested"
+            "state" : "translated",
+            "value" : "已要求"
           }
         }
       }
@@ -50697,8 +50699,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "right"
+            "state" : "translated",
+            "value" : "右"
           }
         }
       }
@@ -51125,8 +51127,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Saturday"
+            "state" : "translated",
+            "value" : "週六"
           }
         }
       }
@@ -52085,7 +52087,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "ShakeToUndo"
           }
         }
@@ -52192,8 +52194,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "shapes instead of colour"
+            "state" : "translated",
+            "value" : "使用形狀而非顏色"
           }
         }
       }
@@ -52299,8 +52301,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Shared albums"
+            "state" : "translated",
+            "value" : "共享相簿"
           }
         }
       }
@@ -52727,8 +52729,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Skip"
+            "state" : "translated",
+            "value" : "略過"
           }
         }
       }
@@ -52834,8 +52836,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Smart albums"
+            "state" : "translated",
+            "value" : "智慧型相簿"
           }
         }
       }
@@ -53048,8 +53050,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Songs"
+            "state" : "translated",
+            "value" : "歌曲"
           }
         }
       }
@@ -53368,8 +53370,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Source Code"
+            "state" : "translated",
+            "value" : "原始碼"
           }
         }
       }
@@ -53689,7 +53691,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "SpeakScreen"
           }
         }
@@ -53796,7 +53798,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "SpeakSelection"
           }
         }
@@ -53903,8 +53905,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Speed"
+            "state" : "translated",
+            "value" : "速度"
           }
         }
       }
@@ -54224,8 +54226,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "State"
+            "state" : "translated",
+            "value" : "狀態"
           }
         }
       }
@@ -54545,8 +54547,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Storage"
+            "state" : "translated",
+            "value" : "儲存空間"
           }
         }
       }
@@ -54759,8 +54761,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Sunday"
+            "state" : "translated",
+            "value" : "週日"
           }
         }
       }
@@ -55294,8 +55296,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "System Info"
+            "state" : "translated",
+            "value" : "系統資料"
           }
         }
       }
@@ -55508,7 +55510,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "systemVersion"
           }
         }
@@ -55621,7 +55623,7 @@
       }
     },
     "Telephony" : {
-      "comment" : "Category title shown in the home list, navigation bar, and as a heading on the per-category screen.",
+      "comment" : "Category title shown in the home list, navigation bar, and as a heading on the per-category screen.\nSignal card name in the Telephony category — placeholder shown on macOS where CoreTelephony is unavailable.",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -57004,8 +57006,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Thermal state"
+            "state" : "translated",
+            "value" : "溫度狀態"
           }
         }
       }
@@ -57224,8 +57226,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "This %1$@ has been running for %2$@."
+            "state" : "translated",
+            "value" : "這部 %@ 已經開機 %@。"
           }
         }
       }
@@ -57551,8 +57553,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Thursday"
+            "state" : "translated",
+            "value" : "週四"
           }
         }
       }
@@ -59797,8 +59799,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Try again"
+            "state" : "translated",
+            "value" : "再試"
           }
         }
       }
@@ -59904,8 +59906,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Tuesday"
+            "state" : "translated",
+            "value" : "週二"
           }
         }
       }
@@ -60011,8 +60013,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Types"
+            "state" : "translated",
+            "value" : "種類"
           }
         }
       }
@@ -60118,8 +60120,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Unknown"
+            "state" : "translated",
+            "value" : "未知"
           }
         }
       }
@@ -60225,8 +60227,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Unspecified"
+            "state" : "translated",
+            "value" : "未指定"
           }
         }
       }
@@ -60338,8 +60340,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "use the %1$@ calendar instead of %2$@"
+            "state" : "translated",
+            "value" : "使用%1$@作為日曆，而非%2$@"
           }
         }
       }
@@ -60445,8 +60447,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "User acceleration (g)"
+            "state" : "translated",
+            "value" : "用户加速度 (g)"
           }
         }
       }
@@ -60552,8 +60554,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "User albums"
+            "state" : "translated",
+            "value" : "用户相簿"
           }
         }
       }
@@ -60659,8 +60661,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "User-created album count."
+            "state" : "translated",
+            "value" : "用户製作的相簿數量。"
           }
         }
       }
@@ -60766,7 +60768,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "userInterfaceStyle"
           }
         }
@@ -61734,8 +61736,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Video count"
+            "state" : "translated",
+            "value" : "影片數量"
           }
         }
       }
@@ -61841,7 +61843,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "VideoAutoplay"
           }
         }
@@ -62055,8 +62057,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Voice languages"
+            "state" : "translated",
+            "value" : "聲音語言"
           }
         }
       }
@@ -62162,8 +62164,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "VoiceOver running"
+            "state" : "translated",
+            "value" : "「旁白」正在執行中"
           }
         }
       }
@@ -62269,8 +62271,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Voices you've explicitly downloaded. Most devices have none of these."
+            "state" : "translated",
+            "value" : "你明確下載的聲音數目。多數裝置未有下載。"
           }
         }
       }
@@ -63338,8 +63340,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Website"
+            "state" : "translated",
+            "value" : "網站"
           }
         }
       }
@@ -63445,8 +63447,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "WebView Fingerprint"
+            "state" : "translated",
+            "value" : "WebView 指紋"
           }
         }
       }
@@ -63552,8 +63554,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Wednesday"
+            "state" : "translated",
+            "value" : "週三"
           }
         }
       }
@@ -63659,8 +63661,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Welcome to Loupe"
+            "state" : "translated",
+            "value" : "歡迎使用 Loupe"
           }
         }
       }
@@ -63766,8 +63768,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "What is fingerprinting?"
+            "state" : "translated",
+            "value" : "甚麼是指紋？"
           }
         }
       }
@@ -65904,8 +65906,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether the VoiceOver screen reader is active."
+            "state" : "translated",
+            "value" : "「旁白」螢幕閱讀器是否啟用。"
           }
         }
       }
@@ -66011,8 +66013,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether you have %@ Lockdown Mode turned on."
+            "state" : "translated",
+            "value" : "你是否於 %@ 開啟󠄁封鎖模式。"
           }
         }
       }
@@ -66331,8 +66333,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Why we built Psylo"
+            "state" : "translated",
+            "value" : "我們為甚麼做 Psylo"
           }
         }
       }
@@ -66444,8 +66446,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "write dates as \"%1$@\" instead of \"%2$@\""
+            "state" : "translated",
+            "value" : "將日期寫作「%1$@」，而非「%2$@」"
           }
         }
       }
@@ -66557,8 +66559,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "write numbers as %1$@ instead of %2$@"
+            "state" : "translated",
+            "value" : "使用%1$@書寫數字，而非%2$@"
           }
         }
       }
@@ -66663,7 +66665,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "X"
           }
         }
@@ -66983,8 +66985,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You have a few other apps installed, too."
+            "state" : "translated",
+            "value" : "你亦安裝了其他一些 App。"
           }
         }
       }
@@ -67197,8 +67199,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You likely own a Tesla."
+            "state" : "translated",
+            "value" : "你可能擁有一輛 Tesla。"
           }
         }
       }
@@ -67304,8 +67306,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You may be a developer or work in tech."
+            "state" : "translated",
+            "value" : "你可能是開發者，或在技術公司工作。"
           }
         }
       }
@@ -67411,8 +67413,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You may be a gamer."
+            "state" : "translated",
+            "value" : "你可能是一名玩家。"
           }
         }
       }
@@ -67518,8 +67520,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You may be a heavy social media user."
+            "state" : "translated",
+            "value" : "你可能是社交媒體的重度使用者。"
           }
         }
       }
@@ -67625,8 +67627,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You may be actively dating."
+            "state" : "translated",
+            "value" : "你可能正活躍於約會。"
           }
         }
       }
@@ -67732,8 +67734,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You may be interested in finance or investing."
+            "state" : "translated",
+            "value" : "你可能對金融或投資有興趣。"
           }
         }
       }
@@ -67839,8 +67841,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You may be into self-improvement."
+            "state" : "translated",
+            "value" : "你可能鍾意自我提升。"
           }
         }
       }
@@ -67946,8 +67948,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You seem to care about your privacy."
+            "state" : "translated",
+            "value" : "你看起來關心自己的私隱。"
           }
         }
       }
@@ -68285,8 +68287,8 @@
             "plural" : {
               "other" : {
                 "stringUnit" : {
-                  "state" : "needs_review",
-                  "value" : "You've copied or cut something %1$(count)lld times since this %2$(device)@ was set up."
+                  "state" : "translated",
+                  "value" : "自 %2$(device)@ 裝置設定開始，你已複製或剪下 %1$(count)lld 次。"
                 }
               }
             }
@@ -69043,8 +69045,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your preferred time format: 12-hour or 24-hour."
+            "state" : "translated",
+            "value" : "你偏好的時間格式：12 小時制或 24 小時制。"
           }
         }
       }
@@ -69156,8 +69158,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your region is %1$@, but you %2$@."
+            "state" : "translated",
+            "value" : "你的地區是%1$@，不過你%2$@。"
           }
         }
       }
@@ -69263,8 +69265,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your region is set to %@."
+            "state" : "translated",
+            "value" : "你的地區已設為%@。"
           }
         }
       }
@@ -69697,8 +69699,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "your week starts %1$@ instead of %2$@"
+            "state" : "translated",
+            "value" : "你的一週由%1$@開始，而非%2$@"
           }
         }
       }
