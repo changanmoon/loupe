@@ -210,7 +210,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "(未查詢到)"
+            "value" : "（未查詢）"
           }
         }
       }
@@ -316,8 +316,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "%@ shows a prompt the first time an app asks."
+            "state" : "translated",
+            "value" : "%@ 會在某個 App 首次提出要求時顯示提示。"
           }
         }
       }
@@ -1671,8 +1671,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "3-axis acceleration in g."
+            "state" : "translated",
+            "value" : "三軸加速度，單位 g。"
           }
         }
       }
@@ -1778,8 +1778,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "3-axis magnetic field in µT (uncalibrated)."
+            "state" : "translated",
+            "value" : "三軸磁場，單位 µT（未校準）。"
           }
         }
       }
@@ -1885,8 +1885,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "3-axis rotation rate in rad/s (uncalibrated)."
+            "state" : "translated",
+            "value" : "三軸旋轉率，單位 rad/s（未校準）。"
           }
         }
       }
@@ -1993,7 +1993,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "12小時制"
+            "value" : "12 小時制"
           }
         }
       }
@@ -2100,7 +2100,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "24小時制"
+            "value" : "24 小時制"
           }
         }
       }
@@ -2206,8 +2206,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "60 Hz on most devices, 120 Hz on ProMotion displays."
+            "state" : "translated",
+            "value" : "大部分裝置為 60 Hz，ProMotion 螢幕則為 120 Hz。"
           }
         }
       }
@@ -2313,8 +2313,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "A hash of the iCloud account token. The token isn't shared between different apps, though for the same app it remains consistent across app installs."
+            "state" : "translated",
+            "value" : "iCloud 帳户代號的雜湊值。代號不會在不同 App 之間共用，但同一個 App 在每次重新安裝後讀到的值仍然一致。"
           }
         }
       }
@@ -2420,8 +2420,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "A single coordinate reading can pin you to within a few meters. Altitude narrows it further, often down to a specific floor of a building."
+            "state" : "translated",
+            "value" : "單憑一次座標讀數，就能把你鎖定在幾米範圍之內。海拔更可收窄範圍，往往精確到某幢大廈的某一層。"
           }
         }
       }
@@ -2739,8 +2739,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Absolute altitude (m)"
+            "state" : "translated",
+            "value" : "絕對海拔（m）"
           }
         }
       }
@@ -2846,8 +2846,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Absolute altitude accuracy (m)"
+            "state" : "translated",
+            "value" : "絕對海拔精確度（m）"
           }
         }
       }
@@ -2953,8 +2953,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Absolute altitude precision (m)"
+            "state" : "translated",
+            "value" : "絕對海拔精準度（m）"
           }
         }
       }
@@ -3060,8 +3060,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Acc"
+            "state" : "translated",
+            "value" : "精確度"
           }
         }
       }
@@ -3167,8 +3167,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Acceleration in g with gravity removed."
+            "state" : "translated",
+            "value" : "已扣除重力的加速度，單位 g。"
           }
         }
       }
@@ -3274,8 +3274,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Accelerometer (g)"
+            "state" : "translated",
+            "value" : "加速度計（g）"
           }
         }
       }
@@ -3381,8 +3381,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Accelerometer, gyro, and other motion sensors"
+            "state" : "translated",
+            "value" : "加速度計、陀螺儀及其他動作感應器"
           }
         }
       }
@@ -3702,8 +3702,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Accuracy authorization"
+            "state" : "translated",
+            "value" : "精確度授權"
           }
         }
       }
@@ -3809,8 +3809,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Active services"
+            "state" : "translated",
+            "value" : "使用中的服務"
           }
         }
       }
@@ -4023,8 +4023,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Activity classification (e.g., walking, running) and confidence level."
+            "state" : "translated",
+            "value" : "活動分類（例如步行、跑步）與信心度。"
           }
         }
       }
@@ -4130,8 +4130,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Activity, steps, and altitude"
+            "state" : "translated",
+            "value" : "活動、步數與海拔"
           }
         }
       }
@@ -4237,8 +4237,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Actual downscale ratio. Differs from `scale` on Plus/Pro Max models."
+            "state" : "translated",
+            "value" : "實際縮放比例。在 Plus/Pro Max 機型上與 `scale` 不同。"
           }
         }
       }
@@ -4344,8 +4344,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Adapter state and nearby devices"
+            "state" : "translated",
+            "value" : "適配器狀態與附近裝置"
           }
         }
       }
@@ -4451,8 +4451,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Added in last 30 days"
+            "state" : "translated",
+            "value" : "最近 30 日新增"
           }
         }
       }
@@ -4558,8 +4558,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Additional accessibility flags any app can check. Each one you've turned on adds a distinguishing detail."
+            "state" : "translated",
+            "value" : "任何 App 都可以查看的其他輔助使用旗標。你每開啟一個，就多一項可供區分的細節。"
           }
         }
       }
@@ -4665,8 +4665,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Address book metadata"
+            "state" : "translated",
+            "value" : "通訊錄中繼資料"
           }
         }
       }
@@ -4879,8 +4879,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Air pressure (kPa)"
+            "state" : "translated",
+            "value" : "氣壓（kPa）"
           }
         }
       }
@@ -4986,8 +4986,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "AirPlay audio (RAOP)"
+            "state" : "translated",
+            "value" : "AirPlay 音訊（RAOP）"
           }
         }
       }
@@ -5093,8 +5093,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "AirPlay receivers"
+            "state" : "translated",
+            "value" : "AirPlay 接收器"
           }
         }
       }
@@ -5307,8 +5307,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "All audio devices"
+            "state" : "translated",
+            "value" : "所有音訊裝置"
           }
         }
       }
@@ -5414,8 +5414,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "All families"
+            "state" : "translated",
+            "value" : "所有字體家族"
           }
         }
       }
@@ -5735,8 +5735,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Altitude (m)"
+            "state" : "translated",
+            "value" : "海拔（m）"
           }
         }
       }
@@ -5842,8 +5842,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Altitude above sea level."
+            "state" : "translated",
+            "value" : "高於海平面的高度。"
           }
         }
       }
@@ -5954,8 +5954,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Any app on your %1$@ can quietly read these values without asking. Each one seems harmless on its own, but together they can be enough to single your %2$@ out."
+            "state" : "translated",
+            "value" : "你的 %1$@ 上任何 App 都可以悄悄讀取這些值，毋需先詢問。單看每一項都顯得無害，但合在一起，就足以把你的 %2$@ 從眾多裝置中認出來。"
           }
         }
       }
@@ -6061,8 +6061,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Any app on your %@ can read these. There's no prompt and nothing for you to see or approve."
+            "state" : "translated",
+            "value" : "你的 %@ 上任何 App 都能讀取這些值。沒有任何提示，亦沒有東西需要你查看或批准。"
           }
         }
       }
@@ -6275,8 +6275,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "App build and install info"
+            "state" : "translated",
+            "value" : "App 組建與安裝資訊"
           }
         }
       }
@@ -6382,8 +6382,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "App detection via URL schemes"
+            "state" : "translated",
+            "value" : "透過 URL 結構偵測 App"
           }
         }
       }
@@ -6596,8 +6596,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Appears to be identical across all iOS and iPadOS devices."
+            "state" : "translated",
+            "value" : "在所有 iOS 與 iPadOS 裝置上似乎完全相同。"
           }
         }
       }
@@ -6704,7 +6704,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apple帳户"
+            "value" : "Apple 帳户"
           }
         }
       }
@@ -6810,8 +6810,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Apple Music capabilities"
+            "state" : "translated",
+            "value" : "Apple Music 功能"
           }
         }
       }
@@ -6917,8 +6917,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Apple's internal hardware identifier (e.g., iPhone16,1 or MacBookPro18,2)."
+            "state" : "translated",
+            "value" : "Apple 內部硬件識別碼（例如 iPhone16,1 或 MacBookPro18,2）。"
           }
         }
       }
@@ -7024,8 +7024,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Approximate device memory as reported to JavaScript."
+            "state" : "translated",
+            "value" : "JavaScript 回報的約略裝置記憶體容量。"
           }
         }
       }
@@ -7131,8 +7131,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Apps can quietly check which other apps you have installed. That mix hints at your work, travel, finances, hobbies, and habits."
+            "state" : "translated",
+            "value" : "App 可以悄悄地查看你安裝了哪些其他 App。這個組合暗示你的工作、旅遊、財務、興趣與習慣。"
           }
         }
       }
@@ -7238,8 +7238,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Apps from the same list where `canOpenURL` returned `false`."
+            "state" : "translated",
+            "value" : "同一份清單中 `canOpenURL` 回傳 `false` 的 App。"
           }
         }
       }
@@ -7452,8 +7452,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Artists with the most songs in your library."
+            "state" : "translated",
+            "value" : "你音樂資料庫中歌曲最多的藝人。"
           }
         }
       }
@@ -7666,8 +7666,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Attitude (°)"
+            "state" : "translated",
+            "value" : "姿態（°）"
           }
         }
       }
@@ -7987,8 +7987,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Audio routes and capabilities"
+            "state" : "translated",
+            "value" : "音訊路由與功能"
           }
         }
       }
@@ -8201,8 +8201,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Available capacity"
+            "state" : "translated",
+            "value" : "可用容量"
           }
         }
       }
@@ -8308,8 +8308,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Available interfaces"
+            "state" : "translated",
+            "value" : "可用介面"
           }
         }
       }
@@ -8415,8 +8415,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Average active pace (s/m)"
+            "state" : "translated",
+            "value" : "平均活動配速（s/m）"
           }
         }
       }
@@ -8522,8 +8522,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Average active pace over the queried interval."
+            "state" : "translated",
+            "value" : "所查詢時段內的平均活動配速。"
           }
         }
       }
@@ -8735,8 +8735,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Barometric pressure reading."
+            "state" : "translated",
+            "value" : "氣壓計讀數。"
           }
         }
       }
@@ -8842,8 +8842,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Battery & Power"
+            "state" : "translated",
+            "value" : "電池與電源"
           }
         }
       }
@@ -8949,8 +8949,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Battery charge level and charging state. Changes slowly, so the value can persist across short sessions."
+            "state" : "translated",
+            "value" : "電量與充電狀態。變化很慢，因此短時間的使用階段都會是這個值。"
           }
         }
       }
@@ -9056,8 +9056,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Battery level & state"
+            "state" : "translated",
+            "value" : "電量與狀態"
           }
         }
       }
@@ -9163,8 +9163,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bias-corrected rotation rate in rad/s."
+            "state" : "translated",
+            "value" : "已修正偏差的旋轉率，單位 rad/s。"
           }
         }
       }
@@ -9270,8 +9270,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "BLE device names and signal strength discovered during a brief scan."
+            "state" : "translated",
+            "value" : "短暫掃描期間發現的 BLE 裝置名稱與訊號強度。"
           }
         }
       }
@@ -9377,8 +9377,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "BLE peripherals (5s scan)"
+            "state" : "translated",
+            "value" : "BLE 周邊裝置（5 秒掃描）"
           }
         }
       }
@@ -10018,8 +10018,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bonjour discovery lists the speakers, TVs, printers, and other devices on your Wi-Fi network. That inventory is often unique to your home."
+            "state" : "translated",
+            "value" : "Bonjour 探索會列出你 Wi-Fi 網絡上的喇叭、電視、打印機與其他裝置。這份清單往往獨屬於你的家。"
           }
         }
       }
@@ -10125,8 +10125,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Bonjour scan for nearby services"
+            "state" : "translated",
+            "value" : "以 Bonjour 掃描附近服務"
           }
         }
       }
@@ -10232,8 +10232,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Boot time"
+            "state" : "translated",
+            "value" : "開機時間"
           }
         }
       }
@@ -10339,8 +10339,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "bottom"
+            "state" : "translated",
+            "value" : "底部"
           }
         }
       }
@@ -10553,8 +10553,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Browser cancelled"
+            "state" : "translated",
+            "value" : "瀏覽器已取消"
           }
         }
       }
@@ -10660,8 +10660,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Browser-style fingerprinting"
+            "state" : "translated",
+            "value" : "瀏覽器式指紋識別"
           }
         }
       }
@@ -10874,8 +10874,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Build stamp"
+            "state" : "translated",
+            "value" : "組建標記"
           }
         }
       }
@@ -11302,8 +11302,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Calendar provider names."
+            "state" : "translated",
+            "value" : "日曆提供者名稱。"
           }
         }
       }
@@ -11409,8 +11409,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Calendar types (local, CalDAV, Exchange, subscription, birthday)."
+            "state" : "translated",
+            "value" : "日曆類型（本機、CalDAV、Exchange、訂閱、生日）。"
           }
         }
       }
@@ -11516,8 +11516,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Calendars, sources, and events"
+            "state" : "translated",
+            "value" : "日曆、來源與行程"
           }
         }
       }
@@ -11623,8 +11623,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Calibrated 3-axis magnetic field in µT with accuracy indicator."
+            "state" : "translated",
+            "value" : "已校準的三軸磁場，單位 µT，並附精確度指標。"
           }
         }
       }
@@ -12158,8 +12158,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Camera lineup and capabilities"
+            "state" : "translated",
+            "value" : "相機陣容與功能"
           }
         }
       }
@@ -12372,8 +12372,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Canvas fingerprint"
+            "state" : "translated",
+            "value" : "畫布指紋"
           }
         }
       }
@@ -12479,7 +12479,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "catalog playback"
           }
         }
@@ -12586,8 +12586,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Cellular service and radio info"
+            "state" : "translated",
+            "value" : "流動網絡服務與無線資訊"
           }
         }
       }
@@ -12800,8 +12800,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Change in altitude since the sensor started."
+            "state" : "translated",
+            "value" : "感應器啟動以來的海拔變化。"
           }
         }
       }
@@ -13014,8 +13014,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Charge, power, and thermal state"
+            "state" : "translated",
+            "value" : "充電、電源與熱能狀態"
           }
         }
       }
@@ -13121,8 +13121,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Checks for VPN-related interface names (tap, tun, ipsec) in system proxy settings."
+            "state" : "translated",
+            "value" : "在系統代理設定中檢查與 VPN 相關的介面名稱（tap、tun、ipsec）。"
           }
         }
       }
@@ -13335,8 +13335,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Clever uses of public APIs to extract more details than they were meant to."
+            "state" : "translated",
+            "value" : "巧妙運用公開 API，擷取超出原本設計用途的細節。"
           }
         }
       }
@@ -13442,8 +13442,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Clipboard activity and content types"
+            "state" : "translated",
+            "value" : "剪貼簿活動與內容類型"
           }
         }
       }
@@ -13656,8 +13656,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Compact vs regular in each axis. Varies by device type and orientation."
+            "state" : "translated",
+            "value" : "各軸向的緊湊與標準尺寸。會因裝置類型與方向而異。"
           }
         }
       }
@@ -13763,8 +13763,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Companion link (Apple)"
+            "state" : "translated",
+            "value" : "Companion link（Apple）"
           }
         }
       }
@@ -13870,8 +13870,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Comparing your region's defaults with the settings you've customized."
+            "state" : "translated",
+            "value" : "比較你地區的預設值與你自訂的設定。"
           }
         }
       }
@@ -13977,8 +13977,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Compass bearing in degrees relative to magnetic north."
+            "state" : "translated",
+            "value" : "相對於磁北的指南針方位角（度）。"
           }
         }
       }
@@ -14084,8 +14084,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Compass heading"
+            "state" : "translated",
+            "value" : "指南針方位"
           }
         }
       }
@@ -14191,8 +14191,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Complete list of audio devices visible to the system."
+            "state" : "translated",
+            "value" : "系統可見的所有音訊裝置清單。"
           }
         }
       }
@@ -14298,8 +14298,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Confidence"
+            "state" : "translated",
+            "value" : "信心度"
           }
         }
       }
@@ -14406,7 +14406,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已連接的輸入硬件（內建、耳機或配件咪高風）。"
+            "value" : "已連接的輸入硬件（內建、耳機或配件麥克風）。"
           }
         }
       }
@@ -14833,8 +14833,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Coordinate"
+            "state" : "translated",
+            "value" : "座標"
           }
         }
       }
@@ -14940,8 +14940,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Coordinate and movement data"
+            "state" : "translated",
+            "value" : "座標與移動資料"
           }
         }
       }
@@ -15259,8 +15259,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Copy as key: value"
+            "state" : "translated",
+            "value" : "複製為 key: value"
           }
         }
       }
@@ -15472,8 +15472,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "CoreMotion is an iOS-only framework."
+            "state" : "translated",
+            "value" : "CoreMotion 只支援 iOS。"
           }
         }
       }
@@ -15579,8 +15579,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "CoreTelephony is an iOS-only framework."
+            "state" : "translated",
+            "value" : "CoreTelephony 只支援 iOS。"
           }
         }
       }
@@ -15686,8 +15686,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Course"
+            "state" : "translated",
+            "value" : "行進方向"
           }
         }
       }
@@ -15793,8 +15793,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "CPU architecture identifiers from the kernel."
+            "state" : "translated",
+            "value" : "核心提供的 CPU 架構識別碼。"
           }
         }
       }
@@ -15900,8 +15900,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Creation date of the app's Documents folder. Indicates when the app was installed."
+            "state" : "translated",
+            "value" : "App「文件」資料夾的建立日期，可反映 App 的安裝時間。"
           }
         }
       }
@@ -16007,8 +16007,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Current activity"
+            "state" : "translated",
+            "value" : "現時活動"
           }
         }
       }
@@ -16114,8 +16114,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Current cadence (steps/s)"
+            "state" : "translated",
+            "value" : "現時步頻（steps/s）"
           }
         }
       }
@@ -16221,8 +16221,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Current inputs"
+            "state" : "translated",
+            "value" : "現時輸入"
           }
         }
       }
@@ -16328,8 +16328,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Current install date"
+            "state" : "translated",
+            "value" : "本次安裝日期"
           }
         }
       }
@@ -16435,8 +16435,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Current outputs"
+            "state" : "translated",
+            "value" : "現時輸出"
           }
         }
       }
@@ -16542,8 +16542,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Current pace (s/m)"
+            "state" : "translated",
+            "value" : "現時配速（s/m）"
           }
         }
       }
@@ -16649,8 +16649,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Current screen brightness (0.0 to 1.0). Changes with your adjustments and ambient light."
+            "state" : "translated",
+            "value" : "現時的螢幕亮度（0.0 至 1.0）。會隨你的調整與環境光線改變。"
           }
         }
       }
@@ -16756,8 +16756,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Current speed. A value of -1 means unknown."
+            "state" : "translated",
+            "value" : "現時的速度。值為 -1 表示未知。"
           }
         }
       }
@@ -16863,8 +16863,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Current system output volume (0.0 to 1.0)."
+            "state" : "translated",
+            "value" : "現時的系統輸出音量（0.0 至 1.0）。"
           }
         }
       }
@@ -16970,8 +16970,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Current thermal state. Can reflect workload or charging."
+            "state" : "translated",
+            "value" : "現時的熱能狀態。可反映工作負載或充電情況。"
           }
         }
       }
@@ -17077,8 +17077,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "DAC / ADC latency (s)"
+            "state" : "translated",
+            "value" : "DAC/ADC 延遲（s）"
           }
         }
       }
@@ -17184,8 +17184,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "DAC and ADC latency for the current audio route."
+            "state" : "translated",
+            "value" : "現時的音訊路由的 DAC 與 ADC 延遲。"
           }
         }
       }
@@ -17291,7 +17291,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Date.getTimezoneOffset"
           }
         }
@@ -17505,8 +17505,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Default user agent string. Includes device class and WebKit version."
+            "state" : "translated",
+            "value" : "預設的 User-Agent 字串，內含裝置類別與 WebKit 版本。"
           }
         }
       }
@@ -17826,8 +17826,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Detected apps"
+            "state" : "translated",
+            "value" : "偵測到的 App"
           }
         }
       }
@@ -17933,8 +17933,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Detected by calling `canOpenURL` against each URL scheme."
+            "state" : "translated",
+            "value" : "逐一對每個 URL 結構呼叫 `canOpenURL` 來偵測。"
           }
         }
       }
@@ -18147,8 +18147,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Device Motion"
+            "state" : "translated",
+            "value" : "裝置動作"
           }
         }
       }
@@ -18468,8 +18468,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Direction of travel. A value of -1 means unknown."
+            "state" : "translated",
+            "value" : "行進方向。值為 -1 表示未知。"
           }
         }
       }
@@ -18682,8 +18682,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Display attributes are unavailable because the app is not attached to a scene."
+            "state" : "translated",
+            "value" : "App 未連接至場景，因此無法取得顯示屬性。"
           }
         }
       }
@@ -18896,8 +18896,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Distance today (m)"
+            "state" : "translated",
+            "value" : "今日距離（m）"
           }
         }
       }
@@ -19003,8 +19003,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Distinct artist count."
+            "state" : "translated",
+            "value" : "不重複的藝人數目。"
           }
         }
       }
@@ -19110,8 +19110,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Distinct calendar providers (e.g., iCloud, Gmail, Exchange)."
+            "state" : "translated",
+            "value" : "不重複的日曆提供者（例如 iCloud、Gmail、Exchange）。"
           }
         }
       }
@@ -19429,8 +19429,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Dynamic Type size: the text-size preference you've set in Settings."
+            "state" : "translated",
+            "value" : "動態字型大小：你在「設定」中選擇的文字大小偏好。"
           }
         }
       }
@@ -19541,8 +19541,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Each section below reads a public %1$@ API that any app can quietly call. Tap a category to see what your %2$@ gives away, and how those values add up to a fingerprint."
+            "state" : "translated",
+            "value" : "下面每個分類都會讀取一項公開的 %1$@ API，任何 App 都可以悄悄呼叫。點一下任一分類，看看你的 %2$@ 會透露什麼，以及這些值如何加總成一組指紋。"
           }
         }
       }
@@ -19648,8 +19648,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Earliest recorded install date. Persists in the Keychain across uninstalls."
+            "state" : "translated",
+            "value" : "最早記錄的安裝日期。即使移除 App，記錄仍保留在鑰匙圈中。"
           }
         }
       }
@@ -19756,7 +19756,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "電郵地址數目"
+            "value" : "電郵地址數量"
           }
         }
       }
@@ -19862,7 +19862,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "啟󠄁用 %@"
+            "value" : "啟用 %@"
           }
         }
       }
@@ -19969,7 +19969,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已啟󠄁用"
+            "value" : "已啟用"
           }
         }
       }
@@ -20075,8 +20075,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Enabled keyboard languages in order."
+            "state" : "translated",
+            "value" : "已啟用的鍵盤語言，依序排列。"
           }
         }
       }
@@ -20183,7 +20183,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已強化"
+            "value" : "增強"
           }
         }
       }
@@ -20290,7 +20290,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已强化/優質聲音"
+            "value" : "增強/優質聲音"
           }
         }
       }
@@ -20502,8 +20502,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Estimated absolute altitude above sea level."
+            "state" : "translated",
+            "value" : "估算的高於海平面絕對海拔。"
           }
         }
       }
@@ -20609,8 +20609,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Estimated accuracy of the altitude reading."
+            "state" : "translated",
+            "value" : "海拔讀數的估算精確度。"
           }
         }
       }
@@ -20716,8 +20716,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Estimated cadence in steps per second."
+            "state" : "translated",
+            "value" : "估算的每秒步數。"
           }
         }
       }
@@ -20823,8 +20823,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Estimated distance traveled today."
+            "state" : "translated",
+            "value" : "今日估算的行走距離。"
           }
         }
       }
@@ -20930,8 +20930,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Estimated floors ascended today."
+            "state" : "translated",
+            "value" : "今日估算的上升樓層數。"
           }
         }
       }
@@ -21037,8 +21037,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Estimated floors descended today."
+            "state" : "translated",
+            "value" : "今日估算的下降樓層數。"
           }
         }
       }
@@ -21144,8 +21144,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Estimated pace of forward motion."
+            "state" : "translated",
+            "value" : "估算的前進配速。"
           }
         }
       }
@@ -21251,8 +21251,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Estimated step count for today."
+            "state" : "translated",
+            "value" : "今日估算的步數。"
           }
         }
       }
@@ -21572,8 +21572,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Event count within a 60-day window around today."
+            "state" : "translated",
+            "value" : "以今日為中心 60 日範圍內的行程數量。"
           }
         }
       }
@@ -21680,7 +21680,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "行程 (±30 日)"
+            "value" : "行程（±30 日）"
           }
         }
       }
@@ -21786,8 +21786,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ever wondered how advertisers track you online across different apps?\n\nAny app you have can quietly read many small details about your %@: your region, time zone, keyboard languages, system settings, and much more."
+            "state" : "translated",
+            "value" : "你有沒有想過，廣告商是如何跨 App 在網上追蹤你的？\n\n你安裝的任何 App 都可以悄悄地讀取你 %@ 的許多細節：地區、時區、鍵盤語言、系統設定等等。"
           }
         }
       }
@@ -22212,8 +22212,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Fingerprinting Highlights"
+            "state" : "translated",
+            "value" : "指紋識別重點"
           }
         }
       }
@@ -22319,7 +22319,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "「指紋」透過結合一般設定來識別 %@，而非依賴追蹤器 ID。無論地區、語言、型號、儲存空間大小，甚至開啟時間，都能縮小可能裝置的範圍。當這些因素足夠多且結合在一起時，就可以有合理的置信度認出你的裝置。"
+            "value" : "指紋識別不靠追蹤器 ID，而是把一些普通的設定組合起來認出一部 %@。地區、語言、型號、儲存容量，甚至開機時間，每一項都會縮小可能裝置的範圍。累積到足夠多，就能以相當的把握單獨認出你這一部。"
           }
         }
       }
@@ -22426,7 +22426,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一星期的第一日"
+            "value" : "每週的第一日"
           }
         }
       }
@@ -22639,8 +22639,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "First launch date of the current installation."
+            "state" : "translated",
+            "value" : "本次安裝的首次啟動日期。"
           }
         }
       }
@@ -22746,8 +22746,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Floor"
+            "state" : "translated",
+            "value" : "樓層"
           }
         }
       }
@@ -22853,8 +22853,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Floors ascended"
+            "state" : "translated",
+            "value" : "上升樓層"
           }
         }
       }
@@ -22960,8 +22960,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Floors descended"
+            "state" : "translated",
+            "value" : "下降樓層"
           }
         }
       }
@@ -23174,8 +23174,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Free space on your %@. It changes slowly, so similar values across sessions can be correlated to one another."
+            "state" : "translated",
+            "value" : "你的 %@ 上的可用空間。變化很慢，因此不同使用階段出現相近的值時，可以互相對應。"
           }
         }
       }
@@ -23281,8 +23281,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Frequent locations"
+            "state" : "translated",
+            "value" : "常到地點"
           }
         }
       }
@@ -23495,8 +23495,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Full list of available font families."
+            "state" : "translated",
+            "value" : "所有可用字體家族的完整列表。"
           }
         }
       }
@@ -23602,8 +23602,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Full per-voice list with language, gender, and quality."
+            "state" : "translated",
+            "value" : "每個聲音的完整列表，附語言、性別與品質。"
           }
         }
       }
@@ -23709,8 +23709,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Fused orientation as roll, pitch, and yaw in degrees."
+            "state" : "translated",
+            "value" : "融合後的裝置姿態，以滾轉、俯仰與偏航的角度表示。"
           }
         }
       }
@@ -23816,8 +23816,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gated"
+            "state" : "translated",
+            "value" : "需要權限"
           }
         }
       }
@@ -23923,8 +23923,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Geotagged photos"
+            "state" : "translated",
+            "value" : "帶有地理標記的相片"
           }
         }
       }
@@ -24137,8 +24137,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "GPU details and capabilities"
+            "state" : "translated",
+            "value" : "GPU 詳細資料與功能"
           }
         }
       }
@@ -24351,8 +24351,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "GPU name as Metal reports it (e.g., `Apple A18 Pro GPU`)."
+            "state" : "translated",
+            "value" : "Metal 回報的 GPU 名稱（例如 `Apple A18 Pro GPU`）。"
           }
         }
       }
@@ -24458,8 +24458,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "GPU renderer string reported by WebGL."
+            "state" : "translated",
+            "value" : "WebGL 回報的 GPU 算繪器字串。"
           }
         }
       }
@@ -24565,8 +24565,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Graphics & Metal"
+            "state" : "translated",
+            "value" : "圖形與 Metal"
           }
         }
       }
@@ -24672,8 +24672,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gravity (g)"
+            "state" : "translated",
+            "value" : "重力（g）"
           }
         }
       }
@@ -24779,8 +24779,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gravity vector in g, separated from user-induced acceleration by the system."
+            "state" : "translated",
+            "value" : "以 g 為單位的重力向量，系統已將用户自身動作造成的加速度從中分離。"
           }
         }
       }
@@ -24886,8 +24886,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Grayscale color filter"
+            "state" : "translated",
+            "value" : "灰階濾鏡"
           }
         }
       }
@@ -25100,8 +25100,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Guided Access active"
+            "state" : "translated",
+            "value" : "「引導使用」已啟用"
           }
         }
       }
@@ -25207,8 +25207,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Gyroscope, raw (rad/s)"
+            "state" : "translated",
+            "value" : "陀螺儀，原始值（rad/s）"
           }
         }
       }
@@ -25314,8 +25314,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "HAP (HomeKit protocol)"
+            "state" : "translated",
+            "value" : "HAP（HomeKit 協定）"
           }
         }
       }
@@ -25421,8 +25421,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hardware identifier for this camera. Stable across apps with camera permission."
+            "state" : "translated",
+            "value" : "此相機的硬件識別碼。在擁有相機權限的 App 之間保持一致。"
           }
         }
       }
@@ -25528,8 +25528,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hardware sample rate"
+            "state" : "translated",
+            "value" : "硬件取樣率"
           }
         }
       }
@@ -25742,8 +25742,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Hash of a rendered 2D canvas. Varies by GPU and WebKit version."
+            "state" : "translated",
+            "value" : "算繪後 2D 畫布的雜湊值。會因 GPU 與 WebKit 版本而異。"
           }
         }
       }
@@ -26277,8 +26277,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Here are some of the things your apps can see. Each one isn't necessarily unique on its own, but together they can be enough to form a fingerprint that follows you online."
+            "state" : "translated",
+            "value" : "以下是你的 App 可以看到的一部分內容。每一項單獨來看未必獨特，但合在一起，足以形成一個在網上跟隨你的指紋。"
           }
         }
       }
@@ -26384,8 +26384,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "HomeKit accessories"
+            "state" : "translated",
+            "value" : "HomeKit 配件"
           }
         }
       }
@@ -26491,8 +26491,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Horizontal"
+            "state" : "translated",
+            "value" : "水平"
           }
         }
       }
@@ -26598,8 +26598,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Horizontal accuracy"
+            "state" : "translated",
+            "value" : "水平精確度"
           }
         }
       }
@@ -26812,8 +26812,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "How much GPU memory the system suggests apps target."
+            "state" : "translated",
+            "value" : "系統建議 App 使用的 GPU 記憶體容量。"
           }
         }
       }
@@ -27133,8 +27133,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "iCloud and App Store account signals"
+            "state" : "translated",
+            "value" : "iCloud 與 App Store 帳户訊號"
           }
         }
       }
@@ -27240,8 +27240,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "iCloud Music Library"
+            "state" : "translated",
+            "value" : "iCloud 音樂資料庫"
           }
         }
       }
@@ -27347,8 +27347,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "iCloud token hash"
+            "state" : "translated",
+            "value" : "iCloud 代號雜湊值"
           }
         }
       }
@@ -27562,7 +27562,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "影像數量"
+            "value" : "圖片數量"
           }
         }
       }
@@ -27989,8 +27989,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Incomplete reminders"
+            "state" : "translated",
+            "value" : "未完成的提醒事項"
           }
         }
       }
@@ -28203,8 +28203,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "increased contrast"
+            "state" : "translated",
+            "value" : "增加對比"
           }
         }
       }
@@ -28310,8 +28310,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Increments each time the pasteboard changes. The same counter is visible to every app."
+            "state" : "translated",
+            "value" : "每當剪貼簿內容改變就會遞增。每個 App 讀到的都是同一個計數。"
           }
         }
       }
@@ -28524,8 +28524,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Indoor floor level, when available in mapped buildings."
+            "state" : "translated",
+            "value" : "在已建模的建築物內，可取得室內樓層。"
           }
         }
       }
@@ -28631,8 +28631,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Inferred from %@ being installed."
+            "state" : "translated",
+            "value" : "根據你安裝了 %@ 推斷而來。"
           }
         }
       }
@@ -28744,8 +28744,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Inferred from a time zone (%1$@) that doesn't match your %2$@'s region setting."
+            "state" : "translated",
+            "value" : "由一個時區（%1$@）推斷而來，該時區與你的 %2$@ 地區設定不符。"
           }
         }
       }
@@ -29065,8 +29065,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Inset values shaped by the notch or Dynamic Island. Varies by device chassis."
+            "state" : "translated",
+            "value" : "內縮值由瀏海或動態島的形狀決定。會因機身而異。"
           }
         }
       }
@@ -29172,8 +29172,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Install count"
+            "state" : "translated",
+            "value" : "安裝次數"
           }
         }
       }
@@ -29386,8 +29386,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Install history"
+            "state" : "translated",
+            "value" : "安裝記錄"
           }
         }
       }
@@ -29493,8 +29493,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Installed Apps Probe"
+            "state" : "translated",
+            "value" : "已安裝 App 探測"
           }
         }
       }
@@ -29600,8 +29600,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Installed font families"
+            "state" : "translated",
+            "value" : "已安裝字體家族"
           }
         }
       }
@@ -29707,8 +29707,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Installed fonts"
+            "state" : "translated",
+            "value" : "已安裝字體"
           }
         }
       }
@@ -29814,8 +29814,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Installed text-to-speech voices"
+            "state" : "translated",
+            "value" : "已安裝的文字轉語音聲音"
           }
         }
       }
@@ -30135,8 +30135,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Interface names that may indicate a VPN tunnel."
+            "state" : "translated",
+            "value" : "可能顯示存在 VPN 通道的介面名稱。"
           }
         }
       }
@@ -30242,8 +30242,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Interfaces, addresses, and VPN signals"
+            "state" : "translated",
+            "value" : "介面、位址與 VPN 訊號"
           }
         }
       }
@@ -30349,8 +30349,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Invert Colors"
+            "state" : "translated",
+            "value" : "反轉顏色"
           }
         }
       }
@@ -30456,8 +30456,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "IPP printers"
+            "state" : "translated",
+            "value" : "IPP 打印機"
           }
         }
       }
@@ -30563,7 +30563,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "isConstrained"
           }
         }
@@ -30884,8 +30884,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "ISO country code from your App Store account. Pins the account to a country regardless of where the %@ is right now."
+            "state" : "translated",
+            "value" : "你 App Store 帳户的 ISO 國家代碼。無論現時 %@ 在哪裡，帳户都會鎖定在某個國家。"
           }
         }
       }
@@ -31312,8 +31312,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kernel, runtime, and OS state"
+            "state" : "translated",
+            "value" : "核心、執行環境與作業系統狀態"
           }
         }
       }
@@ -31526,8 +31526,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Labels used for phone numbers (e.g., mobile, home, work)."
+            "state" : "translated",
+            "value" : "電話號碼所用的標籤（例如手機、家中、公司）。"
           }
         }
       }
@@ -31633,8 +31633,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Language tags covered by the installed voices."
+            "state" : "translated",
+            "value" : "已安裝聲音涵蓋的語言標籤。"
           }
         }
       }
@@ -31740,8 +31740,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Language, region, and time settings"
+            "state" : "translated",
+            "value" : "語言、地區與時間設定"
           }
         }
       }
@@ -31847,8 +31847,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "larger text"
+            "state" : "translated",
+            "value" : "更大字體"
           }
         }
       }
@@ -32061,8 +32061,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Lens type, position, and field of view."
+            "state" : "translated",
+            "value" : "鏡頭類型、位置與視角。"
           }
         }
       }
@@ -32274,8 +32274,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Level"
+            "state" : "translated",
+            "value" : "電量"
           }
         }
       }
@@ -32381,8 +32381,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Library counts and listening tastes"
+            "state" : "translated",
+            "value" : "音樂庫數量與聆聽喜好"
           }
         }
       }
@@ -32488,8 +32488,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Library counts, geotags, and locations"
+            "state" : "translated",
+            "value" : "圖庫數量、地理標記與地點"
           }
         }
       }
@@ -32702,8 +32702,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Limited"
+            "state" : "translated",
+            "value" : "部分"
           }
         }
       }
@@ -32808,8 +32808,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Links"
+            "state" : "translated",
+            "value" : "連結"
           }
         }
       }
@@ -32915,8 +32915,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "List titles"
+            "state" : "translated",
+            "value" : "列表標題"
           }
         }
       }
@@ -33022,8 +33022,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Listener cancelled"
+            "state" : "translated",
+            "value" : "監聽器已取消"
           }
         }
       }
@@ -33128,8 +33128,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "LIVE"
+            "state" : "translated",
+            "value" : "即時"
           }
         }
       }
@@ -33234,8 +33234,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Live updates"
+            "state" : "translated",
+            "value" : "即時更新"
           }
         }
       }
@@ -33448,8 +33448,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Local hostname"
+            "state" : "translated",
+            "value" : "本機主機名稱"
           }
         }
       }
@@ -33556,7 +33556,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "區域網絡"
+            "value" : "本機網絡"
           }
         }
       }
@@ -33662,8 +33662,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Local Network permission result unknown"
+            "state" : "translated",
+            "value" : "本機網絡權限結果未知"
           }
         }
       }
@@ -33769,8 +33769,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Locale & Region"
+            "state" : "translated",
+            "value" : "語言與地區"
           }
         }
       }
@@ -33876,8 +33876,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Locale string (e.g., `en_US@calendar=gregorian`) combining language, region, and calendar."
+            "state" : "translated",
+            "value" : "結合語言、地區與日曆的語系字串（例如 `en_US@calendar=gregorian`）。"
           }
         }
       }
@@ -34197,8 +34197,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Location authorization status."
+            "state" : "translated",
+            "value" : "位置授權狀態。"
           }
         }
       }
@@ -34304,8 +34304,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Locations from the most recently taken geotagged photos."
+            "state" : "translated",
+            "value" : "最近拍攝、帶有地理標記的相片所顯示的地點。"
           }
         }
       }
@@ -34519,7 +34519,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已為此 %@ 開啟封鎖模式。"
+            "value" : "你的 %@ 已開啟封鎖模式。"
           }
         }
       }
@@ -34626,7 +34626,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "封鎖模式並非常見，且必須手動開啟󠄁。"
+            "value" : "封鎖模式並非常見，而且必須手動開啟。"
           }
         }
       }
@@ -34732,8 +34732,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Logical CPU core count as reported to JavaScript."
+            "state" : "translated",
+            "value" : "JavaScript 回報的邏輯 CPU 核心數。"
           }
         }
       }
@@ -34839,8 +34839,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Look Up Place Names"
+            "state" : "translated",
+            "value" : "查詢地點名稱"
           }
         }
       }
@@ -34946,8 +34946,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Look up place names?"
+            "state" : "translated",
+            "value" : "要查詢地點名稱嗎？"
           }
         }
       }
@@ -35053,8 +35053,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Look Up Places"
+            "state" : "translated",
+            "value" : "查詢地點"
           }
         }
       }
@@ -35266,8 +35266,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe can turn the geotags in your photos into place names using an Apple service. Only the raw coordinates are sent, never your photos. You can change this anytime with the switch on this screen."
+            "state" : "translated",
+            "value" : "Loupe 可以使用 Apple 服務，把你相片中的地理標記轉成地點名稱。只會傳送原始座標，絕不會傳送你的相片。你可以隨時用此畫面的開關更改。"
           }
         }
       }
@@ -35373,7 +35373,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Loupe 是 Mysk 的免費開放源始碼研究應用程式。如這項工作能助你明白應用程式怎樣了解你的裝置，不妨試下 Psylo——我們為 iOS 與 iPadOS 而設的隱私優先瀏覽器，具有代理伺服器支援的瀏覽、隔離分頁與防「指紋」保護功能。"
+            "value" : "Loupe 是 Mysk 推出的免費的開放原始碼的研究型 App。如果這份成果幫助你了解 App 能從你的裝置讀到什麼，不妨試試 Psylo：我們為 iOS 與 iPadOS 打造的隱私優先瀏覽器，提供由代理伺服器支援的瀏覽、獨立分頁與防止指紋識別的保護。"
           }
         }
       }
@@ -35484,8 +35484,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe reads all of this on your %@ and keeps it here. Nothing is uploaded, synced, or shared. You can export your Loupe data at any time and save it locally or through any sharing method you choose."
+            "state" : "translated",
+            "value" : "Loupe 在你的 %@ 上讀取這一切，並將其留在本機。不會上傳、同步或分享任何內容。你可以隨時輸出 Loupe 資料，儲存在本機，或透過你選擇的分享方式分享。"
           }
         }
       }
@@ -35597,8 +35597,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe reads these signals on your %@ and keeps them here. Nothing is uploaded, synced, or shared. You can export your Loupe data at any time and save it locally or through any sharing method you choose.\n\nLoupe is also free and open source, so you can see exactly how it works."
+            "state" : "translated",
+            "value" : "Loupe 在你的 %@ 上讀取這些訊號，並將它們留在本機。不會上傳、同步或分享任何內容。你可以隨時輸出 Loupe 資料，儲存在本機，或透過你選擇的分享方式分享。\n\nLoupe 亦是一個免費的開源軟件，你可以親眼看到它的運作方式。"
           }
         }
       }
@@ -35810,8 +35810,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe shows you all of that in one place"
+            "state" : "translated",
+            "value" : "Loupe 把這一切集中呈現給你"
           }
         }
       }
@@ -35917,8 +35917,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Loupe turns the geotags in your photos into place names using an Apple service. Only the raw coordinates are sent, never your photos."
+            "state" : "translated",
+            "value" : "Loupe 會使用 Apple 服務，把你相片中的地理標記轉成地點名稱。只會傳送原始座標，絕不會傳送你的相片。"
           }
         }
       }
@@ -36237,8 +36237,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Magnetic field, calibrated (µT)"
+            "state" : "translated",
+            "value" : "磁場，已校準（µT）"
           }
         }
       }
@@ -36344,8 +36344,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Magnetometer, raw (µT)"
+            "state" : "translated",
+            "value" : "磁力計，原始值（µT）"
           }
         }
       }
@@ -36664,8 +36664,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Matter smart home"
+            "state" : "translated",
+            "value" : "Matter 智慧家庭"
           }
         }
       }
@@ -36771,8 +36771,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Max frames per second"
+            "state" : "translated",
+            "value" : "最大影格率"
           }
         }
       }
@@ -36878,8 +36878,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Media & Apple Music"
+            "state" : "translated",
+            "value" : "媒體與 Apple Music"
           }
         }
       }
@@ -36985,8 +36985,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "MediaPlayer's library APIs are iOS-only."
+            "state" : "translated",
+            "value" : "MediaPlayer 的音樂庫 API 只支援 iOS。"
           }
         }
       }
@@ -37199,8 +37199,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Metal GPU families this hardware supports."
+            "state" : "translated",
+            "value" : "此硬件支援的 Metal GPU 系列。"
           }
         }
       }
@@ -37413,8 +37413,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Missing apps"
+            "state" : "translated",
+            "value" : "找不到的 App"
           }
         }
       }
@@ -37520,8 +37520,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Model identifier"
+            "state" : "translated",
+            "value" : "型號識別碼"
           }
         }
       }
@@ -37841,8 +37841,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Most common genres by song count."
+            "state" : "translated",
+            "value" : "按歌曲數量計，最常見的曲風。"
           }
         }
       }
@@ -37948,8 +37948,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Most common locations found across all geotagged photos."
+            "state" : "translated",
+            "value" : "所有帶地理標記的相片中最常出現的地點。"
           }
         }
       }
@@ -38055,8 +38055,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Motion & Fitness"
+            "state" : "translated",
+            "value" : "動作與健身"
           }
         }
       }
@@ -38162,8 +38162,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Motion & Sensors"
+            "state" : "translated",
+            "value" : "動作與感應器"
           }
         }
       }
@@ -38269,8 +38269,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Motion activity unavailable on this device"
+            "state" : "translated",
+            "value" : "此裝置不提供動作活動資料"
           }
         }
       }
@@ -38376,8 +38376,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Motion is not available on macOS"
+            "state" : "translated",
+            "value" : "macOS 不提供動作資料"
           }
         }
       }
@@ -38483,8 +38483,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Motion sensors stream up to 100 readings a second, and the patterns can hint at how you walk."
+            "state" : "translated",
+            "value" : "動作感應器每秒最多輸出 100 次讀數，這些模式可以暗示你的走路方式。"
           }
         }
       }
@@ -38804,8 +38804,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Music library counts and your most-played artists are taste signals that ad and recommendation networks pay for."
+            "state" : "translated",
+            "value" : "音樂庫的數量與你最常聽的藝人都是偏好訊號，廣告與推薦網絡願意為此付費。"
           }
         }
       }
@@ -38911,8 +38911,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Music library is not available on macOS"
+            "state" : "translated",
+            "value" : "macOS 不提供音樂資料庫"
           }
         }
       }
@@ -39018,8 +39018,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Native bounds"
+            "state" : "translated",
+            "value" : "原生尺寸"
           }
         }
       }
@@ -39232,7 +39232,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "navigator.deviceMemory"
           }
         }
@@ -39339,7 +39339,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "navigator.hardwareConcurrency"
           }
         }
@@ -40088,8 +40088,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Network interface address (local IP or cellular IP)."
+            "state" : "translated",
+            "value" : "網絡介面位址（本機 IP 或流動 IP）。"
           }
         }
       }
@@ -40195,8 +40195,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Network interface types present (e.g., cellular, Wi-Fi, wired)."
+            "state" : "translated",
+            "value" : "現有的網絡介面類型（例如流動網絡、Wi-Fi、有線）。"
           }
         }
       }
@@ -40302,7 +40302,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "下一個"
+            "value" : "下一步"
           }
         }
       }
@@ -40408,8 +40408,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "No active cellular subscription detected."
+            "state" : "translated",
+            "value" : "沒有偵測到使用中的流動網絡服務。"
           }
         }
       }
@@ -40515,8 +40515,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "No active window scene"
+            "state" : "translated",
+            "value" : "沒有使用中的視窗場景"
           }
         }
       }
@@ -40836,8 +40836,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "none enabled"
+            "state" : "translated",
+            "value" : "未啟用任何項目"
           }
         }
       }
@@ -40942,8 +40942,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "None of these readings are a name or an account. But together, they can be distinctive enough to recognize your %@ again. When a tracker sees the same combination show up twice, it can link those sessions across apps or days."
+            "state" : "translated",
+            "value" : "這些讀取結果沒有一項是你的姓名或帳户。但合在一起，足以讓追蹤器再次認出你的 %@。當同一組合出現兩次，追蹤器就能把不同 App 或不同日子的使用階段連結起來。"
           }
         }
       }
@@ -41049,8 +41049,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Not available on macOS"
+            "state" : "translated",
+            "value" : "macOS 不支援"
           }
         }
       }
@@ -41156,8 +41156,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Not collected"
+            "state" : "translated",
+            "value" : "尚未收集"
           }
         }
       }
@@ -41371,7 +41371,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "未啟󠄁用"
+            "value" : "未啟用"
           }
         }
       }
@@ -41477,8 +41477,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Nothing leaves your %@"
+            "state" : "translated",
+            "value" : "沒有任何資料會離開你的 %@"
           }
         }
       }
@@ -41584,8 +41584,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of active cellular services (e.g., dual SIM)."
+            "state" : "translated",
+            "value" : "使用中的流動網絡服務數量（例如雙卡雙待）。"
           }
         }
       }
@@ -41691,8 +41691,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of audio assets in the photo library."
+            "state" : "translated",
+            "value" : "相片圖庫中的音訊項目數量。"
           }
         }
       }
@@ -41798,8 +41798,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of available text-to-speech voices. Higher counts usually mean you've downloaded Enhanced or Premium voices."
+            "state" : "translated",
+            "value" : "可用的文字轉語音聲音數量。數目越多，通常代表你下載了增強或優質聲音。"
           }
         }
       }
@@ -41905,8 +41905,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of cameras on your %@. The count also includes \"virtual\" cameras that simulate various focal lengths."
+            "state" : "translated",
+            "value" : "你的 %@ 上的相機數量。此數目亦包括模擬不同焦距的「虛擬」相機。"
           }
         }
       }
@@ -42012,8 +42012,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of contact sources (e.g., iCloud, local, Exchange)."
+            "state" : "translated",
+            "value" : "通訊錄來源的數量（例如 iCloud、本機、Exchange）。"
           }
         }
       }
@@ -42119,8 +42119,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of CPU cores visible to apps. Can fluctuate with thermal throttling."
+            "state" : "translated",
+            "value" : "App 可見的 CPU 核心數。可能因散熱降頻而變動。"
           }
         }
       }
@@ -42226,8 +42226,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of font families installed. A count above the system default usually means you've added custom fonts."
+            "state" : "translated",
+            "value" : "已安裝的字體家族數量。高於系統預設值通常代表你加裝了自訂字體。"
           }
         }
       }
@@ -42333,8 +42333,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of images accessible to the app."
+            "state" : "translated",
+            "value" : "App 可讀取的圖片數量。"
           }
         }
       }
@@ -42440,8 +42440,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of input channels on the default input device."
+            "state" : "translated",
+            "value" : "預設輸入裝置上的輸入聲道數量。"
           }
         }
       }
@@ -42547,8 +42547,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of items on the pasteboard."
+            "state" : "translated",
+            "value" : "剪貼簿上的項目數量。"
           }
         }
       }
@@ -42654,8 +42654,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of output channels on the default output device."
+            "state" : "translated",
+            "value" : "預設輸出裝置上的輸出聲道數量。"
           }
         }
       }
@@ -42761,8 +42761,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of reminder lists."
+            "state" : "translated",
+            "value" : "提醒事項列表的數量。"
           }
         }
       }
@@ -42868,8 +42868,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of times this app has been installed. Keychain entries persist across uninstalls."
+            "state" : "translated",
+            "value" : "這個 App 被安裝的次數。鑰匙圈中的記錄會跨安裝保留。"
           }
         }
       }
@@ -42975,8 +42975,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Number of videos accessible to the app."
+            "state" : "translated",
+            "value" : "App 可讀取的影片數量。"
           }
         }
       }
@@ -43189,8 +43189,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "on/off switch labels"
+            "state" : "translated",
+            "value" : "開/關標籤"
           }
         }
       }
@@ -43403,7 +43403,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "開啟󠄁「設定」"
+            "value" : "開啟「設定」"
           }
         }
       }
@@ -43509,8 +43509,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Opportunistic"
+            "state" : "translated",
+            "value" : "隨時"
           }
         }
       }
@@ -43616,8 +43616,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Ordered list of preferred languages."
+            "state" : "translated",
+            "value" : "偏好語言的排序列表。"
           }
         }
       }
@@ -43830,8 +43830,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Other active flags"
+            "state" : "translated",
+            "value" : "其他啟用中的旗標"
           }
         }
       }
@@ -43937,8 +43937,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Other audio playing"
+            "state" : "translated",
+            "value" : "其他音訊正在播放"
           }
         }
       }
@@ -44258,8 +44258,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Output ports and their names (e.g., paired AirPods, AirPlay receivers)."
+            "state" : "translated",
+            "value" : "輸出連接埠及其名稱（例如已配對的 AirPods、AirPlay 接收器）。"
           }
         }
       }
@@ -44472,8 +44472,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Passive"
+            "state" : "translated",
+            "value" : "被動"
           }
         }
       }
@@ -44579,8 +44579,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Pasteboard"
+            "state" : "translated",
+            "value" : "剪貼簿"
           }
         }
       }
@@ -44793,8 +44793,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Philips Hue bridges"
+            "state" : "translated",
+            "value" : "Philips Hue 橋接器"
           }
         }
       }
@@ -44900,8 +44900,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Phone number count"
+            "state" : "translated",
+            "value" : "電話號碼數量"
           }
         }
       }
@@ -45007,8 +45007,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Phone number labels"
+            "state" : "translated",
+            "value" : "電話號碼標籤"
           }
         }
       }
@@ -45114,8 +45114,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Photo counts, album names, and the geotags embedded in your photos can reveal where you've been and where you spend most of your time, without an app needing to open a single image."
+            "state" : "translated",
+            "value" : "相片數量、相簿名稱、相片內嵌與地理標記，可以透露你去過哪裡及最常停留的地方，App 毋須開啟任何一張圖片。"
           }
         }
       }
@@ -45328,8 +45328,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Photos and videos with embedded GPS coordinates."
+            "state" : "translated",
+            "value" : "內嵌 GPS 座標的相片與影片。"
           }
         }
       }
@@ -45435,8 +45435,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Physical memory"
+            "state" : "translated",
+            "value" : "實體記憶體"
           }
         }
       }
@@ -45542,8 +45542,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Pitch"
+            "state" : "translated",
+            "value" : "俯仰"
           }
         }
       }
@@ -45649,8 +45649,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Platform string reported by the browser (e.g., 'iPhone', 'iPad')."
+            "state" : "translated",
+            "value" : "瀏覽器回報的平台字串（例如「iPhone」、「iPad」）。"
           }
         }
       }
@@ -45757,7 +45757,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "播放清單"
+            "value" : "播放列表"
           }
         }
       }
@@ -45863,8 +45863,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Point-to-pixel ratio (the canonical @2x / @3x value)."
+            "state" : "translated",
+            "value" : "點與像素的比例（即 @2x / @3x 的標準值）。"
           }
         }
       }
@@ -45970,8 +45970,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Postal address count"
+            "state" : "translated",
+            "value" : "郵寄地址數量"
           }
         }
       }
@@ -46077,8 +46077,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Precise or Reduced accuracy. Determines the granularity of reported coordinates."
+            "state" : "translated",
+            "value" : "精確或縮減的定位精確度。決定回報座標的細緻程度。"
           }
         }
       }
@@ -46184,8 +46184,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Precision of the altitude reading."
+            "state" : "translated",
+            "value" : "海拔讀數的精準度。"
           }
         }
       }
@@ -46291,8 +46291,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Precision of the altitude reading. Negative means unavailable."
+            "state" : "translated",
+            "value" : "海拔讀數的精準度。負數表示無法取得。"
           }
         }
       }
@@ -46398,8 +46398,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Precision of the coordinate. Larger values mean less certainty."
+            "state" : "translated",
+            "value" : "座標的精確度。數值越大，確定性越低。"
           }
         }
       }
@@ -46624,8 +46624,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "prefer %1$@ over %2$@"
+            "state" : "translated",
+            "value" : "偏好 %1$@，而非 %2$@"
           }
         }
       }
@@ -46738,7 +46738,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "偏好%1$@单位，而非%2$@"
+            "value" : "偏好 %1$@ 單位，而非 %2$@"
           }
         }
       }
@@ -46844,8 +46844,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Preferred calendar system (e.g., Gregorian, Islamic, Buddhist)."
+            "state" : "translated",
+            "value" : "偏好的日曆系統（例如西曆、伊斯蘭曆、佛曆）。"
           }
         }
       }
@@ -47058,8 +47058,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Preferred languages as reported by the browser."
+            "state" : "translated",
+            "value" : "瀏覽器回報的偏好語言。"
           }
         }
       }
@@ -47165,7 +47165,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "preferredContentSizeCategory"
           }
         }
@@ -47379,8 +47379,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Previous Installs Log"
+            "state" : "translated",
+            "value" : "過往安裝記錄"
           }
         }
       }
@@ -47493,7 +47493,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使用%1$@表示價格，而非%2$@"
+            "value" : "以 %1$@ 標示價格，而非 %2$@"
           }
         }
       }
@@ -47919,8 +47919,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Radio access technology (e.g., LTE, 5G) for this service."
+            "state" : "translated",
+            "value" : "此服務所用的無線接取技術（例如 LTE、5G）。"
           }
         }
       }
@@ -48026,8 +48026,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Radio tech [%@…]"
+            "state" : "translated",
+            "value" : "無線技術 [%@⋯]"
           }
         }
       }
@@ -48239,8 +48239,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Read from accessibility flags any app can check."
+            "state" : "translated",
+            "value" : "讀自任何 App 都能查看的輔助使用旗標。"
           }
         }
       }
@@ -48346,8 +48346,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Read from the clipboard's change counter, a shared number any app can read."
+            "state" : "translated",
+            "value" : "讀自剪貼簿的變更計數，這是任何 App 都能讀取的共用數字。"
           }
         }
       }
@@ -48453,8 +48453,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Read from the connected audio device's name."
+            "state" : "translated",
+            "value" : "讀自已連接音訊裝置的名稱。"
           }
         }
       }
@@ -48560,8 +48560,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Read from the enabled keyboard languages."
+            "state" : "translated",
+            "value" : "讀自已啟用的鍵盤語言。"
           }
         }
       }
@@ -48667,8 +48667,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Read from the storage volume's creation date. How many other %@ devices do you think were set up at that exact second?"
+            "state" : "translated",
+            "value" : "讀自儲存空間的建立日期。你認為有多少部 %@ 是在同一秒設定完成的？"
           }
         }
       }
@@ -48774,8 +48774,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Read from the system's boot time, which is visible to any app."
+            "state" : "translated",
+            "value" : "讀自系統的開機時間，任何 App 都可以看到。"
           }
         }
       }
@@ -48881,8 +48881,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Read from your %@'s region setting. A VPN does not change this."
+            "state" : "translated",
+            "value" : "讀自你的 %@ 的地區設定。VPN 不會改變這一項。"
           }
         }
       }
@@ -48988,8 +48988,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Recent locations"
+            "state" : "translated",
+            "value" : "最近地點"
           }
         }
       }
@@ -49095,8 +49095,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Reclaimable capacity"
+            "state" : "translated",
+            "value" : "可回收容量"
           }
         }
       }
@@ -49202,8 +49202,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Recommended max working set"
+            "state" : "translated",
+            "value" : "建議的最大工作集"
           }
         }
       }
@@ -49416,8 +49416,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "reduced transparency"
+            "state" : "translated",
+            "value" : "減少透明度"
           }
         }
       }
@@ -49736,8 +49736,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Reinstall history kept in Keychain"
+            "state" : "translated",
+            "value" : "重新安裝記錄儲存在鑰匙圈"
           }
         }
       }
@@ -49843,8 +49843,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Relative altitude (m)"
+            "state" : "translated",
+            "value" : "相對海拔（m）"
           }
         }
       }
@@ -49950,8 +49950,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Reminder list names."
+            "state" : "translated",
+            "value" : "提醒事項列表名稱。"
           }
         }
       }
@@ -50164,8 +50164,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Reminder lists and counts"
+            "state" : "translated",
+            "value" : "提醒事項列表與數量"
           }
         }
       }
@@ -50592,8 +50592,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Restricted"
+            "state" : "translated",
+            "value" : "受限"
           }
         }
       }
@@ -50806,8 +50806,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Roll"
+            "state" : "translated",
+            "value" : "滾轉"
           }
         }
       }
@@ -50913,8 +50913,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Rotation rate, bias-corrected (rad/s)"
+            "state" : "translated",
+            "value" : "旋轉率，已修正偏差（rad/s）"
           }
         }
       }
@@ -51020,7 +51020,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "safeAreaInsets"
           }
         }
@@ -51234,7 +51234,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "scale"
           }
         }
@@ -51341,8 +51341,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Scanning for nearby Bluetooth devices reveals the speakers, headphones, watches, and other gear around you, often including their owners' names."
+            "state" : "translated",
+            "value" : "掃描附近的藍牙裝置，會暴露你周圍的喇叭、耳機、手錶與其他裝置，使用者姓名亦常常一併顯示。"
           }
         }
       }
@@ -51448,7 +51448,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "screen (JS)"
           }
         }
@@ -51555,8 +51555,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Screen dimensions and pixel ratio as reported by JavaScript."
+            "state" : "translated",
+            "value" : "JavaScript 回報的螢幕尺寸與像素比例。"
           }
         }
       }
@@ -51662,8 +51662,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Screen specs and rendering capabilities"
+            "state" : "translated",
+            "value" : "螢幕規格與算繪功能"
           }
         }
       }
@@ -51768,8 +51768,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "See Onboarding Again"
+            "state" : "translated",
+            "value" : "再次查看導覽"
           }
         }
       }
@@ -51874,8 +51874,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "See the Highlights"
+            "state" : "translated",
+            "value" : "查看重點"
           }
         }
       }
@@ -51980,8 +51980,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Select a category from the sidebar"
+            "state" : "translated",
+            "value" : "從側邊欄選擇分類"
           }
         }
       }
@@ -52195,7 +52195,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使用形狀而非顏色"
+            "value" : "以形狀代替顏色"
           }
         }
       }
@@ -52408,8 +52408,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Shared iCloud album count."
+            "state" : "translated",
+            "value" : "共享 iCloud 相簿的數量。"
           }
         }
       }
@@ -52515,8 +52515,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Shares a JSON file containing currently loaded raw values"
+            "state" : "translated",
+            "value" : "分享包含現時已載入原始值的 JSON 檔案"
           }
         }
       }
@@ -52622,8 +52622,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Size class"
+            "state" : "translated",
+            "value" : "尺寸級別"
           }
         }
       }
@@ -52943,8 +52943,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Some readings are passively visible to apps with no prompt at all, while others require your permission."
+            "state" : "translated",
+            "value" : "有些讀取結果完全不用提示就能被 App 看到，有些則需要你的授權。"
           }
         }
       }
@@ -53157,8 +53157,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Songs added in the last 30 days."
+            "state" : "translated",
+            "value" : "最近 30 日新增的歌曲。"
           }
         }
       }
@@ -53264,8 +53264,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Sonos speakers"
+            "state" : "translated",
+            "value" : "Sonos 喇叭"
           }
         }
       }
@@ -53477,8 +53477,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Source count"
+            "state" : "translated",
+            "value" : "來源數量"
           }
         }
       }
@@ -53584,8 +53584,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Sources"
+            "state" : "translated",
+            "value" : "來源"
           }
         }
       }
@@ -54012,7 +54012,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Spotify Connect"
           }
         }
@@ -54119,8 +54119,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "sRGB or P3. Newer displays support P3."
+            "state" : "translated",
+            "value" : "sRGB 或 P3。較新的螢幕支援 P3。"
           }
         }
       }
@@ -54333,8 +54333,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Stays the same across every app from the same developer, until you uninstall all of them."
+            "state" : "translated",
+            "value" : "在同一位開發者的所有 App 之間保持一致，直到你把這些 App 全部移除。"
           }
         }
       }
@@ -54440,8 +54440,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Steps today"
+            "state" : "translated",
+            "value" : "今日步數"
           }
         }
       }
@@ -54654,7 +54654,7 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "subscription eligible"
           }
         }
@@ -54868,8 +54868,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Supported families"
+            "state" : "translated",
+            "value" : "支援的系列"
           }
         }
       }
@@ -54975,8 +54975,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Supports raytracing"
+            "state" : "translated",
+            "value" : "支援光線追蹤"
           }
         }
       }
@@ -55082,8 +55082,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Switch Control running"
+            "state" : "translated",
+            "value" : "「切換控制」執行中"
           }
         }
       }
@@ -55189,8 +55189,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "System accessibility flags"
+            "state" : "translated",
+            "value" : "系統輔助使用旗標"
           }
         }
       }
@@ -55403,8 +55403,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "System-generated album count."
+            "state" : "translated",
+            "value" : "系統產生的相簿數量。"
           }
         }
       }
@@ -55616,8 +55616,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Tapping Enable shows the %@ permission prompt. You can revoke access later in Settings."
+            "state" : "translated",
+            "value" : "點下「啟用」會顯示 %@ 權限提示。你之後可以在「設定」中收回存取權。"
           }
         }
       }
@@ -55723,8 +55723,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Telephony"
+            "state" : "translated",
+            "value" : "電話"
           }
         }
       }
@@ -55830,8 +55830,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "The current hardware sample rate."
+            "state" : "translated",
+            "value" : "現時的硬件取樣率。"
           }
         }
       }
@@ -55937,8 +55937,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "The DNS hostname. On some setups, it matches the name you've given your %@."
+            "state" : "translated",
+            "value" : "DNS 主機名稱。在某些設定下，會與你為 %@ 取的名稱相同。"
           }
         }
       }
@@ -56044,8 +56044,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "The full %@ version string the system reports."
+            "state" : "translated",
+            "value" : "系統回報的完整 %@ 版本字串。"
           }
         }
       }
@@ -56151,8 +56151,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "The kernel version string, with build details and compiler timestamps."
+            "state" : "translated",
+            "value" : "核心版本字串，內含組建細節與編譯器時間戳。"
           }
         }
       }
@@ -56258,8 +56258,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "The list of cameras on your %@, with their focal lengths and apertures, often pinpoints the exact model."
+            "state" : "translated",
+            "value" : "你的 %@ 上的相機清單，連同焦距與光圈，往往足以鎖定確切型號。"
           }
         }
       }
@@ -56364,8 +56364,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "The mix of apps on your %@ can hint at your interests and habits. Any app can quietly run these same checks."
+            "state" : "translated",
+            "value" : "你的 %@ 上的 App 組合可以暗示你的興趣與習慣。任何 App 都可以悄悄地進行同樣的檢查。"
           }
         }
       }
@@ -56471,8 +56471,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "The number of contacts and the labels you use (Mom, Spouse, Work) hint at your social circle and relationships."
+            "state" : "translated",
+            "value" : "聯絡人數目與你所用的標籤（媽媽、配偶、公司），暗示你的社交圈及關係。"
           }
         }
       }
@@ -56578,8 +56578,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "The number of events, the calendars you sync, and the sources behind them (iCloud, Exchange, Google) reflect your routine and the services you use."
+            "state" : "translated",
+            "value" : "行程數目、你同步的日曆，以及它們背後的來源（iCloud、Exchange、Google），反映你的日常與所用的服務。"
           }
         }
       }
@@ -56685,8 +56685,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "The screen's physical pixel dimensions."
+            "state" : "translated",
+            "value" : "螢幕的實際像素尺寸。"
           }
         }
       }
@@ -56792,8 +56792,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "The simulator may not report a Metal GPU."
+            "state" : "translated",
+            "value" : "模擬器可能不會回報 Metal GPU。"
           }
         }
       }
@@ -56899,8 +56899,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "The system's local hostname. Usually matches your device name."
+            "state" : "translated",
+            "value" : "系統的本機主機名稱，通常與你的裝置名稱相同。"
           }
         }
       }
@@ -57007,7 +57007,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "溫度狀態"
+            "value" : "熱能狀態"
           }
         }
       }
@@ -57113,8 +57113,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "These APIs report free space including purgeable caches. The gap between them shows how much space the system could free up if asked."
+            "state" : "translated",
+            "value" : "這些 API 回報的可用空間包含可清理的快取。兩者之間的差額，即是系統在需要時能釋放的空間。"
           }
         }
       }
@@ -57227,7 +57227,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "這部 %@ 已經開機 %@。"
+            "value" : "你的 %1$@ 已開機 %2$@。"
           }
         }
       }
@@ -57339,8 +57339,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "This %1$@ was set up or last erased on %2$@."
+            "state" : "translated",
+            "value" : "你的 %1$@ 是在 %2$@ 首次設定或最後一次抹除的。"
           }
         }
       }
@@ -57446,8 +57446,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "This app's build metadata: version, build, and the SDK it was compiled against."
+            "state" : "translated",
+            "value" : "這個 App 的建置中繼資料：版本、組建編號，以及編譯時所用的 SDK。"
           }
         }
       }
@@ -57660,8 +57660,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Time zone identifier"
+            "state" : "translated",
+            "value" : "時區識別碼"
           }
         }
       }
@@ -57767,8 +57767,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Time zone identifier (e.g., `Europe/Berlin`)."
+            "state" : "translated",
+            "value" : "時區識別碼（例如 `Europe/Berlin`）。"
           }
         }
       }
@@ -57874,8 +57874,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Time zone offset in minutes as reported by JavaScript."
+            "state" : "translated",
+            "value" : "JavaScript 回報的時區偏移，以分鐘為單位。"
           }
         }
       }
@@ -57981,8 +57981,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Timestamps of each recorded installation."
+            "state" : "translated",
+            "value" : "每次記錄在案的安裝時間。"
           }
         }
       }
@@ -58088,8 +58088,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "top"
+            "state" : "translated",
+            "value" : "頂部"
           }
         }
       }
@@ -58195,8 +58195,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Top artists"
+            "state" : "translated",
+            "value" : "熱門藝人"
           }
         }
       }
@@ -58302,8 +58302,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Top genres"
+            "state" : "translated",
+            "value" : "熱門曲風"
           }
         }
       }
@@ -58409,8 +58409,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total albums represented in the library."
+            "state" : "translated",
+            "value" : "音樂庫中的專輯總數。"
           }
         }
       }
@@ -58516,8 +58516,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total calendars across all your accounts (iCloud, Exchange, Google, subscribed)."
+            "state" : "translated",
+            "value" : "你所有帳户（iCloud、Exchange、Google、已訂閱）的日曆總數。"
           }
         }
       }
@@ -58623,8 +58623,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total capacity"
+            "state" : "translated",
+            "value" : "總容量"
           }
         }
       }
@@ -58730,8 +58730,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total email addresses across all contacts."
+            "state" : "translated",
+            "value" : "所有聯絡人的電郵地址總數。"
           }
         }
       }
@@ -58837,8 +58837,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total incomplete reminders. Individual titles are not accessed."
+            "state" : "translated",
+            "value" : "未完成提醒事項的總數。不會讀取個別標題。"
           }
         }
       }
@@ -58944,8 +58944,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total number of contacts."
+            "state" : "translated",
+            "value" : "聯絡人總數。"
           }
         }
       }
@@ -59051,8 +59051,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total phone numbers across all contacts."
+            "state" : "translated",
+            "value" : "所有聯絡人的電話號碼總數。"
           }
         }
       }
@@ -59158,8 +59158,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total playlists, including smart and user-made."
+            "state" : "translated",
+            "value" : "播放列表總數，包括智慧型與用户自建的。"
           }
         }
       }
@@ -59265,8 +59265,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total postal addresses across all contacts."
+            "state" : "translated",
+            "value" : "所有聯絡人的郵寄地址總數。"
           }
         }
       }
@@ -59372,8 +59372,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total RAM on your %@."
+            "state" : "translated",
+            "value" : "你的 %@ 上的 RAM 總量。"
           }
         }
       }
@@ -59479,8 +59479,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total songs in the local music library."
+            "state" : "translated",
+            "value" : "本機音樂資料庫中的歌曲總數。"
           }
         }
       }
@@ -59586,8 +59586,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Total storage on your %@"
+            "state" : "translated",
+            "value" : "你的 %@ 上的總儲存空間"
           }
         }
       }
@@ -59693,8 +59693,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Trackers don't need your name, email, or location to recognize you online. The everyday details of your %@, like its settings, languages, and customizations, are often enough.\n\nWhen the same combination of these details shows up again across apps and websites, it stands out. That recurring pattern is your fingerprint."
+            "state" : "translated",
+            "value" : "追蹤器不需要你的姓名、電郵地址或位置，亦能在網上認出你。你的 %@ 的日常細節，例如設定、語言與個人化選項，往往已經足夠。\n\n同一組細節在不同 App 與網站再次出現時，就格外醒目。這種反覆出現的模式，即是你的指紋。"
           }
         }
       }
@@ -60014,7 +60014,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "種類"
+            "value" : "類型"
           }
         }
       }
@@ -60341,7 +60341,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使用%1$@作為日曆，而非%2$@"
+            "value" : "使用 %1$@ 日曆，而非 %2$@"
           }
         }
       }
@@ -60448,7 +60448,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用户加速度 (g)"
+            "value" : "用户加速度（g）"
           }
         }
       }
@@ -60662,7 +60662,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用户製作的相簿數量。"
+            "value" : "用户建立的相簿數量。"
           }
         }
       }
@@ -60875,8 +60875,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Usually a generic product name on iOS and iPadOS 16+. A handful of Apple-approved apps (through entitlements) can still see the name you set."
+            "state" : "translated",
+            "value" : "在 iOS 及 iPadOS 16 以上通常為通用的產品名稱。少數經 Apple 批准的 App（透過授權）仍可看到你設定的名稱。"
           }
         }
       }
@@ -60982,8 +60982,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Usually means you aren't signed in to an App Store account."
+            "state" : "translated",
+            "value" : "通常表示你未登入 App Store 帳户。"
           }
         }
       }
@@ -61089,8 +61089,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Usually means you aren't signed in to iCloud, or iCloud Drive is off."
+            "state" : "translated",
+            "value" : "通常表示你未登入 iCloud，或 iCloud 雲端硬碟已關閉。"
           }
         }
       }
@@ -61196,8 +61196,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Vendor ID and hardware identifiers"
+            "state" : "translated",
+            "value" : "廠商 ID 與硬件識別碼"
           }
         }
       }
@@ -61308,8 +61308,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Version %1$@ (Build %2$@)"
+            "state" : "translated",
+            "value" : "版本 %1$@（組建 %2$@）"
           }
         }
       }
@@ -61415,8 +61415,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Vertical"
+            "state" : "translated",
+            "value" : "垂直"
           }
         }
       }
@@ -61522,8 +61522,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Vertical accuracy"
+            "state" : "translated",
+            "value" : "垂直精確度"
           }
         }
       }
@@ -61629,8 +61629,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "very large text"
+            "state" : "translated",
+            "value" : "超大字體"
           }
         }
       }
@@ -61950,8 +61950,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "visible button shapes"
+            "state" : "translated",
+            "value" : "可見按鈕形狀"
           }
         }
       }
@@ -62165,7 +62165,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "「旁白」正在執行中"
+            "value" : "「旁白」執行中"
           }
         }
       }
@@ -62272,7 +62272,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你明確下載的聲音數目。多數裝置未有下載。"
+            "value" : "你主動下載的聲音。大多數裝置一個都沒有。"
           }
         }
       }
@@ -62378,8 +62378,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Volume capacity and metadata"
+            "state" : "translated",
+            "value" : "儲存空間容量與中繼資料"
           }
         }
       }
@@ -62485,8 +62485,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Volume creation date"
+            "state" : "translated",
+            "value" : "儲存空間建立日期"
           }
         }
       }
@@ -62592,8 +62592,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Volume identifier. Appears to be identical across all iOS and iPadOS devices, so on its own it can't single you out."
+            "state" : "translated",
+            "value" : "儲存空間識別碼。在所有 iOS 與 iPadOS 裝置上似乎完全相同，因此單憑它無法認出你。"
           }
         }
       }
@@ -62699,8 +62699,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Volume name"
+            "state" : "translated",
+            "value" : "儲存空間名稱"
           }
         }
       }
@@ -62806,8 +62806,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Volume UUID"
+            "state" : "translated",
+            "value" : "儲存空間 UUID"
           }
         }
       }
@@ -62913,8 +62913,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "VPN active (heuristic)"
+            "state" : "translated",
+            "value" : "VPN 已啟用（推測）"
           }
         }
       }
@@ -63020,8 +63020,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "VPN scoped proxy keys"
+            "state" : "translated",
+            "value" : "VPN 範圍代理鍵"
           }
         }
       }
@@ -63127,8 +63127,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "We also spotted %@. Each one isn't telling on its own, but it still adds to your fingerprint."
+            "state" : "translated",
+            "value" : "我們也發現了 %@。每一個單獨來看都說明不了什麼，但仍然為你的指紋添上一筆。"
           }
         }
       }
@@ -63234,8 +63234,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "WebGL renderer"
+            "state" : "translated",
+            "value" : "WebGL 算繪器"
           }
         }
       }
@@ -63769,7 +63769,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "甚麼是指紋？"
+            "value" : "甚麼是指紋識別？"
           }
         }
       }
@@ -63874,8 +63874,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "What your %@ reveals"
+            "state" : "translated",
+            "value" : "你的 %@ 透露了什麼"
           }
         }
       }
@@ -63981,8 +63981,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "What your apps can see"
+            "state" : "translated",
+            "value" : "你的 App 能看到什麼"
           }
         }
       }
@@ -64087,8 +64087,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "What your apps say about you"
+            "state" : "translated",
+            "value" : "App 透露的關於你的資訊"
           }
         }
       }
@@ -64194,8 +64194,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "What your installed apps say about you"
+            "state" : "translated",
+            "value" : "你安裝的 App 透露了關於你的資訊"
           }
         }
       }
@@ -64301,8 +64301,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "When your %@ last booted. Stays the same until the next restart."
+            "state" : "translated",
+            "value" : "你的 %@ 上次開機的時間。直到下次重新啟動前都不會改變。"
           }
         }
       }
@@ -64408,8 +64408,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "When your %@ was first set up or last erased."
+            "state" : "translated",
+            "value" : "你的 %@ 首次設定或最後一次抹除的時間。"
           }
         }
       }
@@ -64515,8 +64515,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether another app is currently playing audio."
+            "state" : "translated",
+            "value" : "是否有其他 App 正在播放音訊。"
           }
         }
       }
@@ -64622,8 +64622,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether Classic Invert Colors is on."
+            "state" : "translated",
+            "value" : "是否開啟了「經典反轉顏色」。"
           }
         }
       }
@@ -64729,8 +64729,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether Guided Access is active."
+            "state" : "translated",
+            "value" : "「引導使用」是否啟用。"
           }
         }
       }
@@ -64836,8 +64836,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether Increase Contrast is on."
+            "state" : "translated",
+            "value" : "是否開啟了「增加對比」。"
           }
         }
       }
@@ -64943,8 +64943,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether Low Data Mode is on."
+            "state" : "translated",
+            "value" : "是否開啟了「低數據模式」。"
           }
         }
       }
@@ -65050,8 +65050,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether Reduce Motion is on."
+            "state" : "translated",
+            "value" : "是否開啟了「減少動態效果」。"
           }
         }
       }
@@ -65157,8 +65157,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether Switch Control is active."
+            "state" : "translated",
+            "value" : "「切換控制」是否啟用。"
           }
         }
       }
@@ -65264,8 +65264,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether the current connection is considered expensive (typically cellular)."
+            "state" : "translated",
+            "value" : "現時的連接是否被視為昂貴（通常是流動網絡）。"
           }
         }
       }
@@ -65371,8 +65371,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether the grayscale color filter is on."
+            "state" : "translated",
+            "value" : "是否開啟了灰階濾鏡。"
           }
         }
       }
@@ -65478,8 +65478,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether the pasteboard contains a color value."
+            "state" : "translated",
+            "value" : "剪貼簿是否包含顏色值。"
           }
         }
       }
@@ -65585,8 +65585,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether the pasteboard contains a URL."
+            "state" : "translated",
+            "value" : "剪貼簿是否包含 URL。"
           }
         }
       }
@@ -65692,8 +65692,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether the pasteboard contains an image."
+            "state" : "translated",
+            "value" : "剪貼簿是否包含圖片。"
           }
         }
       }
@@ -65799,8 +65799,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether the pasteboard contains text. Readable without triggering the \"pasted from\" banner."
+            "state" : "translated",
+            "value" : "剪貼簿是否包含文字。可在不彈出「從⋯貼上」橫幅的情況下讀取。"
           }
         }
       }
@@ -66014,7 +66014,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你是否於 %@ 開啟󠄁封鎖模式。"
+            "value" : "你是否在 %@ 上開啟了封鎖模式。"
           }
         }
       }
@@ -66120,8 +66120,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether you have Low Power Mode turned on."
+            "state" : "translated",
+            "value" : "你是否開啟了低耗電模式。"
           }
         }
       }
@@ -66227,8 +66227,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Whether your %@'s GPU supports hardware ray tracing."
+            "state" : "translated",
+            "value" : "你的 %@ 的 GPU 是否支援硬件光線追蹤。"
           }
         }
       }
@@ -66560,7 +66560,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使用%1$@書寫數字，而非%2$@"
+            "value" : "以 %1$@ 書寫數字，而非 %2$@"
           }
         }
       }
@@ -66772,8 +66772,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Yaw"
+            "state" : "translated",
+            "value" : "偏航"
           }
         }
       }
@@ -66878,8 +66878,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You can also change this later in Settings > Privacy & Security."
+            "state" : "translated",
+            "value" : "你亦可以稍後在「設定」>「私隱與保安」中更改。"
           }
         }
       }
@@ -67092,8 +67092,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "You have accessibility settings turned on: %@."
+            "state" : "translated",
+            "value" : "你開啟了這些輔助使用設定：%@。"
           }
         }
       }
@@ -67521,7 +67521,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你可能是社交媒體的重度使用者。"
+            "value" : "你可能是社交媒體的重度用户。"
           }
         }
       }
@@ -68397,8 +68397,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your Apple Music subscription and iCloud Music Library state."
+            "state" : "translated",
+            "value" : "你的 Apple Music 訂閱與 iCloud 音樂資料庫狀態。"
           }
         }
       }
@@ -68504,8 +68504,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your audio accessory is named \"%@\""
+            "state" : "translated",
+            "value" : "你的音訊配件名為「%@」"
           }
         }
       }
@@ -68617,8 +68617,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your audio accessory is named \"%1$@\"… so your name might be %2$@?"
+            "state" : "translated",
+            "value" : "你的音訊配件名為「%1$@」⋯⋯所以你的名字可能是 %2$@？"
           }
         }
       }
@@ -68724,8 +68724,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your keyboards suggest you use %@."
+            "state" : "translated",
+            "value" : "你的鍵盤設定顯示你使用 %@。"
           }
         }
       }
@@ -68831,8 +68831,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your latitude and longitude. With Reduced accuracy, this is a general area rather than a precise point."
+            "state" : "translated",
+            "value" : "你的緯度與經度。在「縮減精確度」下，這是一個大範圍區域，而非精確位置。"
           }
         }
       }
@@ -68938,8 +68938,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your preferred first day of the week. May differ from your region's default."
+            "state" : "translated",
+            "value" : "你偏好的每週第一日，可能與你地區的預設值不同。"
           }
         }
       }
@@ -69372,8 +69372,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your reminder lists, and the accounts they sync from, can identify which services and providers you rely on."
+            "state" : "translated",
+            "value" : "你的提醒事項列表，以及它們同步來源所用的帳户，可以辨認出你依賴哪些服務與提供者。"
           }
         }
       }
@@ -69479,8 +69479,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your specific %@ version."
+            "state" : "translated",
+            "value" : "你的特定 %@ 版本。"
           }
         }
       }
@@ -69586,8 +69586,8 @@
         },
         "zh-HK" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Your time zone hints that you might be visiting or traveling in %@."
+            "state" : "translated",
+            "value" : "你的時區暗示你可能正在 %@ 旅遊。"
           }
         }
       }
@@ -69700,7 +69700,7 @@
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的一週由%1$@開始，而非%2$@"
+            "value" : "每週由 %1$@ 開始，而非 %2$@"
           }
         }
       }
